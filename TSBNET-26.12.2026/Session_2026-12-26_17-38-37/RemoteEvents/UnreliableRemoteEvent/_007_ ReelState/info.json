@@ -1,0 +1,22 @@
+{
+  "class": "UnreliableRemoteEvent",
+  "dropped": 303,
+  "firstSeen": "17:37:28.557",
+  "incoming": 602,
+  "lastSeen": "17:38:35.721",
+  "name": "ReelState",
+  "outgoing": 201,
+  "path": "game:GetService(\"ReplicatedStorage\").Fishing.ReelState",
+  "storedCalls": 500,
+  "totalCalls": 803,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client"
+    }
+  ]
+}

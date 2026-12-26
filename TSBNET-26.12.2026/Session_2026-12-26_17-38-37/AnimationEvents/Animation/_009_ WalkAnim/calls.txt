@@ -1,0 +1,834 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : Animation "WalkAnim"
+ Path    : game:GetService("Workspace").Live.Justice_Coder.Animate.walk.WalkAnim
+ Calls   : 111 total  |  0 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#052  [17:37:29.524]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#062  [17:37:29.674]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#063  [17:37:29.674]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#064  [17:37:29.675]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#071  [17:37:29.775]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#078  [17:37:29.992]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#081  [17:37:30.074]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#084  [17:37:30.175]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#092  [17:37:30.375]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#096  [17:37:30.474]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#100  [17:37:30.557]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#106  [17:37:30.758]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#110  [17:37:30.857]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#111  [17:37:30.857]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#116  [17:37:30.873]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#117  [17:37:30.873]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#118  [17:37:30.873]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#119  [17:37:30.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#125  [17:37:30.908]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#126  [17:37:30.908]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#127  [17:37:30.908]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#128  [17:37:30.908]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#133  [17:37:30.908]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#134  [17:37:30.908]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#135  [17:37:30.909]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#139  [17:37:30.992]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#145  [17:37:31.191]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#149  [17:37:31.292]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#151  [17:37:31.391]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#159  [17:37:31.558]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#160  [17:37:31.557]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#195  [17:37:32.274]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#196  [17:37:32.274]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#197  [17:37:32.275]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#206  [17:37:32.392]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#207  [17:37:32.392]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#611  [17:37:46.923]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#612  [17:37:46.923]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#613  [17:37:46.924]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#625  [17:37:47.306]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#626  [17:37:47.306]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#984  [17:38:02.274]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#985  [17:38:02.274]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#986  [17:38:02.275]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#996  [17:38:02.640]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#997  [17:38:02.640]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1309  [17:38:17.922]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1310  [17:38:17.922]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1311  [17:38:17.922]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1320  [17:38:18.290]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1321  [17:38:18.290]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1551  [17:38:29.639]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1552  [17:38:29.639]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1553  [17:38:29.639]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1563  [17:38:30.006]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1564  [17:38:30.006]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1575  [17:38:30.238]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1576  [17:38:30.238]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1577  [17:38:30.238]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1582  [17:38:30.406]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1587  [17:38:30.423]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1588  [17:38:30.423]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1611  [17:38:30.939]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1612  [17:38:30.939]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1613  [17:38:30.939]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1614  [17:38:30.939]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1621  [17:38:30.989]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1622  [17:38:30.989]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1623  [17:38:30.989]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1624  [17:38:30.989]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1629  [17:38:30.989]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1630  [17:38:30.990]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1631  [17:38:30.990]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1637  [17:38:31.090]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1638  [17:38:31.090]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1658  [17:38:31.523]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1659  [17:38:31.523]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1660  [17:38:31.523]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1661  [17:38:31.523]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1666  [17:38:31.556]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1667  [17:38:31.556]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1668  [17:38:31.556]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1669  [17:38:31.556]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.3, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1674  [17:38:31.556]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1675  [17:38:31.556]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1676  [17:38:31.557]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1680  [17:38:31.690]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1688  [17:38:32.021]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1691  [17:38:32.172]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1694  [17:38:32.323]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1699  [17:38:32.672]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1707  [17:38:32.823]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1710  [17:38:32.971]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1732  [17:38:33.289]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1735  [17:38:33.422]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1742  [17:38:33.505]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1743  [17:38:33.505]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1765  [17:38:34.271]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1766  [17:38:34.271]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1767  [17:38:34.272]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1771  [17:38:34.407]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1778  [17:38:34.721]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1782  [17:38:34.871]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1785  [17:38:35.021]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1788  [17:38:35.106]  ANIMATION  Stopped           
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : {}
+  --------------------------------------------------------
+
+#1789  [17:38:35.105]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1808  [17:38:36.522]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "WalkAnim">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1809  [17:38:36.522]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.Animate
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1810  [17:38:36.523]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "d", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1811  [17:38:36.672]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1817  [17:38:36.989]  ANIMATION  KeyframeReached   
+  Name             : (animation event)
+  Script Path      : (animation)
+  Args             : { "walkfootstep", ["n"] = 1 }
+  --------------------------------------------------------

@@ -1,0 +1,18 @@
+{
+  "class": "Animation",
+  "dropped": 0,
+  "firstSeen": "17:37:39.614",
+  "incoming": 0,
+  "lastSeen": "17:37:40.245",
+  "name": "Animation",
+  "outgoing": 0,
+  "path": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.ImageLabel.2.ViewportFrame.WorldModel.Preview.Animation",
+  "storedCalls": 2,
+  "totalCalls": 2,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.LocalScript"
+    }
+  ]
+}

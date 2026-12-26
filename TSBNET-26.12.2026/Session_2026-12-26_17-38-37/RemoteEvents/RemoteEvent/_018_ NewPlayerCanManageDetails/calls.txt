@@ -1,0 +1,15 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "NewPlayerCanManageDetails"
+ Path    : game:GetService("RobloxReplicatedStorage").NewPlayerCanManageDetails
+ Calls   : 1 total  |  0 outgoing  |  1 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#461  [17:37:43.623]  INCOMING   OnClientEvent     
+  Function Address : 0x6e74b2727bd71b41
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { "8064177049", false, ["n"] = 2 }
+  --------------------------------------------------------

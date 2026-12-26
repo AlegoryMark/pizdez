@@ -1,0 +1,14 @@
+-- ModuleScript: FieldOfView
+-- Path: ReplicatedStorage/Emotes/VFX/Assets/CamRig/FieldOfView
+
+-- Decompiled with Potassium's decompiler.
+
+return {
+    [0] = 25,
+    [270] = 25,
+    [286] = 36,
+    [476] = 36,
+    [477] = 8,
+    [544] = 8,
+    [552] = 36
+};

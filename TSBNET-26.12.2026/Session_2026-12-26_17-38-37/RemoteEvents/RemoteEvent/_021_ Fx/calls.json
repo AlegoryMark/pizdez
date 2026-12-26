@@ -1,0 +1,249 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 64.23270416259766, 437.7544860839844, 43.216758728027344 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1342,
+      "method": "OnClientEvent",
+      "time": "17:38:19.174"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie1\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 67.23744201660156, 437.7544860839844, 43.22565841674805 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1343,
+      "method": "OnClientEvent",
+      "time": "17:38:19.174"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 59.68684387207031, 437.7544860839844, 44.5145149230957 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1344,
+      "method": "OnClientEvent",
+      "time": "17:38:19.305"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie1\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 62.912353515625, 437.7544860839844, 50.13091278076172 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1349,
+      "method": "OnClientEvent",
+      "time": "17:38:19.506"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 62.15850067138672, 437.7544860839844, 49.58646011352539 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1350,
+      "method": "OnClientEvent",
+      "time": "17:38:19.506"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie1\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 57.18409729003906, 437.7544860839844, 51.42218780517578 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1355,
+      "method": "OnClientEvent",
+      "time": "17:38:19.605"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 64.12615966796875, 437.7544860839844, 51.604331970214844 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1356,
+      "method": "OnClientEvent",
+      "time": "17:38:19.605"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 56.379432678222656, 437.7544860839844, 51.31184387207031 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1357,
+      "method": "OnClientEvent",
+      "time": "17:38:19.606"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie1\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 52.94179916381836, 437.7544860839844, 54.584999084472656 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1361,
+      "method": "OnClientEvent",
+      "time": "17:38:19.854"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Color\"] = 1, 1, 1, [\"Kind\"] = \"Cookie2\", [\"Player\"] = <Player \"kto_to20154\">, [\"Pos\"] = 57.235782623291016, 437.7544860839844, 43.70389938354492 }"
+        }
+      ],
+      "caller": {
+        "address": "0xab492ab6b72d5852",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1363,
+      "method": "OnClientEvent",
+      "time": "17:38:20.688"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "Fx",
+    "path": "game:GetService(\"ReplicatedStorage\").GingerbreadDrops.Fx"
+  }
+}

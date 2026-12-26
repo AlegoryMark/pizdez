@@ -1,0 +1,6 @@
+-- ModuleScript: Flipbook
+-- Path: ReplicatedStorage/Resources/VirusOverlord/Kit/Awaken/VFX/Awaken/FlyUp/Mesh/Wind1/Flipbook
+
+-- Decompiled with Potassium's decompiler.
+
+return { "rbxassetid://84637644200696", "rbxassetid://125039068032672", "rbxassetid://76089507180789", "rbxassetid://75853871547508", "rbxassetid://124317055703775", "rbxassetid://116901443981315", "rbxassetid://130646935081843", "rbxassetid://121655563862985", "rbxassetid://78633268020804", "rbxassetid://124134921439011", "rbxassetid://71131945544814", "rbxassetid://101440814425771", "rbxassetid://79257082969818", "rbxassetid://78471336941549", "rbxassetid://102271138691330", "rbxassetid://130697937150313", "rbxassetid://75857866478532", "rbxassetid://95575353040701", "rbxassetid://133361987172906", "rbxassetid://92510883134183", "rbxassetid://128427759492579", "rbxassetid://96746917808637", "rbxassetid://79855188056295", "rbxassetid://121683947551534", "rbxassetid://114398706309527", "rbxassetid://72958068138781", "rbxassetid://112706080463985", "rbxassetid://112181732394562", "rbxassetid://104104948618572", "rbxassetid://113872940437591" };

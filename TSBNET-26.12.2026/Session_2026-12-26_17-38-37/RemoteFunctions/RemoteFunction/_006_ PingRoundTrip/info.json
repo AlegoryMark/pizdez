@@ -1,0 +1,18 @@
+{
+  "class": "RemoteFunction",
+  "dropped": 0,
+  "firstSeen": "17:37:27.658",
+  "incoming": 0,
+  "lastSeen": "17:38:30.522",
+  "name": "PingRoundTrip",
+  "outgoing": 10,
+  "path": "game:GetService(\"ReplicatedStorage\").Ranked.PingRoundTrip",
+  "storedCalls": 10,
+  "totalCalls": 10,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:44.489",
+  "incoming": 1,
+  "lastSeen": "17:37:44.489",
+  "name": "NewPlayerGroupDetails",
+  "outgoing": 0,
+  "path": "game:GetService(\"RobloxReplicatedStorage\").NewPlayerGroupDetails",
+  "storedCalls": 1,
+  "totalCalls": 1,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    }
+  ]
+}

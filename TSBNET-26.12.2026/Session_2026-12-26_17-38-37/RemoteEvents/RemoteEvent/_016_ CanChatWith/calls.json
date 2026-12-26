@@ -1,0 +1,33 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"8064177049\"] = false }"
+        }
+      ],
+      "caller": {
+        "address": "0xadc57ec68b5b3ff2",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 458,
+      "method": "OnClientEvent",
+      "time": "17:37:43.540"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "CanChatWith",
+    "path": "game:GetService(\"RobloxReplicatedStorage\").CanChatWith"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"8064177049\""
+        },
+        {
+          "index": 2,
+          "type": "boolean",
+          "value": "false"
+        }
+      ],
+      "caller": {
+        "address": "0x6e74b2727bd71b41",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 461,
+      "method": "OnClientEvent",
+      "time": "17:37:43.623"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "NewPlayerCanManageDetails",
+    "path": "game:GetService(\"RobloxReplicatedStorage\").NewPlayerCanManageDetails"
+  }
+}

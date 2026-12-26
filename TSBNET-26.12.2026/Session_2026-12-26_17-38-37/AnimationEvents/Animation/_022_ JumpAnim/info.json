@@ -1,0 +1,22 @@
+{
+  "class": "Animation",
+  "dropped": 0,
+  "firstSeen": "17:38:30.423",
+  "incoming": 0,
+  "lastSeen": "17:38:31.371",
+  "name": "JumpAnim",
+  "outgoing": 0,
+  "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate.jump.JumpAnim",
+  "storedCalls": 8,
+  "totalCalls": 8,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate"
+    },
+    {
+      "name": "(animation event)",
+      "script": "(animation)"
+    }
+  ]
+}

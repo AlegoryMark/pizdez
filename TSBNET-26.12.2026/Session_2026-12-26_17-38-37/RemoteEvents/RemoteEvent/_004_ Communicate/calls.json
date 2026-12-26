@@ -1,0 +1,3234 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.D, [\"MousePos\"] = 357.839111, 442.361145, 213.227188, 0.977867126, 0.0782757476, -0.194032907, -0, 0.927380741, 0.374119133, 0.209226787, -0.365838796, 0.906855166 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 5,
+      "method": "FireServer",
+      "time": "17:37:27.527"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.W, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 6,
+      "method": "FireServer",
+      "time": "17:37:27.643"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 116 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 11,
+      "method": "FireServer",
+      "time": "17:37:27.774"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.W, [\"MousePos\"] = 349.704315, 439.275543, 218.770523, 0.91180104, -0.293548524, 0.287137955, -0, 0.699258029, 0.71486944, -0.410632372, -0.651818693, 0.63758415 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 15,
+      "method": "FireServer",
+      "time": "17:37:28.278"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 381.081848, 438.968842, 207.62236, 0.968917727, 0.180821508, -0.168825582, -0, 0.682445467, 0.730936646, 0.247383282, -0.708217502, 0.661233485 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 29,
+      "method": "FireServer",
+      "time": "17:37:29.063"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.D, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 30,
+      "method": "FireServer",
+      "time": "17:37:29.093"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.W, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 31,
+      "method": "FireServer",
+      "time": "17:37:29.093"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.W, [\"MousePos\"] = 379.260834, 438.67041, 205.096375, 0.990257859, -0.0999175832, 0.0969847962, -0, 0.69649756, 0.717559278, -0.139246449, -0.710568726, 0.689712048 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 38,
+      "method": "FireServer",
+      "time": "17:37:29.227"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 44,
+      "method": "FireServer",
+      "time": "17:37:29.376"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.W, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 46,
+      "method": "FireServer",
+      "time": "17:37:29.479"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 373.809723, 438.667389, 201.402039, 0.932473898, -0.26404193, 0.246524617, -1.49011612e-08, 0.682444811, 0.730937243, -0.361237466, -0.681579888, 0.636361897 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 57,
+      "method": "FireServer",
+      "time": "17:37:29.643"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.W, [\"MousePos\"] = 373.69754, 438.667114, 201.513306, 0.932473898, -0.26404193, 0.246524617, -1.49011612e-08, 0.682444811, 0.730937243, -0.361237466, -0.681579888, 0.636361897 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 65,
+      "method": "FireServer",
+      "time": "17:37:29.682"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 93,
+      "method": "FireServer",
+      "time": "17:37:30.377"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 342.553253, 435.53064, 199.967255, 0.73368454, -0.442574501, 0.515591741, -2.98023188e-08, 0.758791983, 0.651333153, -0.679490268, -0.477873087, 0.556713939 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 137,
+      "method": "FireServer",
+      "time": "17:37:30.949"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 148,
+      "method": "FireServer",
+      "time": "17:37:31.259"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.W, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 153,
+      "method": "FireServer",
+      "time": "17:37:31.443"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"LeftClick\", [\"MousePos\"] = 337.037445, 436.213165, 198.425354, 0.884596229, 0.369961232, -0.28393361, -0, 0.608832181, 0.793299079, 0.466357827, -0.701749384, 0.538570583 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 168,
+      "method": "FireServer",
+      "time": "17:37:31.745"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 170,
+      "method": "FireServer",
+      "time": "17:37:31.845"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.W, [\"MousePos\"] = 337.059875, 436.211884, 199.417847, 0.831459045, 0.442770123, -0.335604578, 1.49011594e-08, 0.604055166, 0.796942592, 0.55558598, -0.662625134, 0.502247155 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 191,
+      "method": "FireServer",
+      "time": "17:37:32.244"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.W, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 202,
+      "method": "FireServer",
+      "time": "17:37:32.310"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 117 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 234,
+      "method": "FireServer",
+      "time": "17:37:33.258"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.E, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 237,
+      "method": "FireServer",
+      "time": "17:37:33.370"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.RightControl, [\"MousePos\"] = 316.492188, 438.572083, 207.455597, -0.21059835, -0.211101413, 0.95450753, -0, 0.97640568, 0.215944469, -0.97757268, 0.0454775505, -0.205629423 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 295,
+      "method": "FireServer",
+      "time": "17:37:35.645"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.RightControl, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 304,
+      "method": "FireServer",
+      "time": "17:37:35.979"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.K, [\"MousePos\"] = 307.884521, 435.527679, 176.712265, 0.54955858, -0.174522057, 0.817023516, -7.45057971e-09, 0.977938175, 0.208894596, -0.83545512, -0.114799827, 0.53743434 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 313,
+      "method": "FireServer",
+      "time": "17:37:37.013"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.K, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 314,
+      "method": "FireServer",
+      "time": "17:37:37.143"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"guis\"] = { <ScreenGui \"RankedPlayerList\">, <ScreenGui \"TopbarCentered\">, <ScreenGui \"ControllerSelection\">, <ScreenGui \"serverlist\">, <ScreenGui \"Version\">, <ScreenGui \"ShiftLock\">, <ScreenGui \"TopbarCenteredClipped\">, <ScreenGui \"MobileJunk\">, <ScreenGui \"ChristmasShopGui\">, <ScreenGui \"Gifting\">, <ScreenGui \"Emotes\">, <ScreenGui \"Cosmetics\">, <ScreenGui \"TopbarStandard\">, <ScreenGui \"Ranked\">, <ScreenGui \"ProximityPrompts\">, <ScreenGui \"ExtraSettings\">, <ScreenGui \"Notifications\">, <ScreenGui \"CharacterData\">, <ScreenGui \"BattlePass\">, <ScreenGui \"TreeDonationGui\">, <ScreenGui \"TreeVignette\">, <ScreenGui \"GingerbreadHUD\">, <ScreenGui \"TopbarStandardClipped\">, <ScreenGui \"ChristmasShopFx\">, <ScreenGui \"ChristmasShopFx\">, <ScreenGui \"Lock\">, <ScreenGui \"Bar\">, <ScreenGui \"Hotbar\"> }, [\"Goal\"] = \"Delete Guis\", [\"caller\"] = <ScreenGui \"Emotes\"> }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 342,
+      "method": "FireServer",
+      "time": "17:37:39.614"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.B, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 347,
+      "method": "FireServer",
+      "time": "17:37:39.744"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.B, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 364,
+      "method": "FireServer",
+      "time": "17:37:40.379"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 128 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 376,
+      "method": "FireServer",
+      "time": "17:37:40.858"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 377,
+      "method": "FireServer",
+      "time": "17:37:40.864"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 332.324677, 435.525299, 191.196091, 0.71438086, -0.331515163, 0.616244853, -0, 0.880655408, 0.473757476, -0.699757099, -0.338443279, 0.62912333 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 381,
+      "method": "FireServer",
+      "time": "17:37:41.277"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 385,
+      "method": "FireServer",
+      "time": "17:37:41.463"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 332.255707, 435.527618, 191.173111, 0.70824945, -0.334455758, 0.621709049, -0, 0.880654812, 0.473758668, -0.7059623, -0.335539311, 0.623723269 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 391,
+      "method": "FireServer",
+      "time": "17:37:41.629"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 395,
+      "method": "FireServer",
+      "time": "17:37:41.777"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.879303, 435.529449, 190.993698, 0.705596328, -0.330147475, 0.627006114, -1.49011612e-08, 0.884834468, 0.465905875, -0.708614111, -0.328741461, 0.624335825 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 415,
+      "method": "FireServer",
+      "time": "17:37:42.445"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 468,
+      "method": "FireServer",
+      "time": "17:37:43.746"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.003235, 435.529755, 190.503586, 0.697194576, -0.322826743, 0.640080273, -1.49011594e-08, 0.892867088, 0.450320601, -0.71688199, -0.313961089, 0.622502029 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 482,
+      "method": "FireServer",
+      "time": "17:37:44.009"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 496,
+      "method": "FireServer",
+      "time": "17:37:44.345"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.145447, 435.530548, 190.574722, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 522,
+      "method": "FireServer",
+      "time": "17:37:44.797"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 536,
+      "method": "FireServer",
+      "time": "17:37:45.128"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.190613, 435.52597, 190.560257, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 546,
+      "method": "FireServer",
+      "time": "17:37:45.412"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 554,
+      "method": "FireServer",
+      "time": "17:37:45.646"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.302063, 435.526093, 190.6866, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 560,
+      "method": "FireServer",
+      "time": "17:37:45.830"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 84 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 564,
+      "method": "FireServer",
+      "time": "17:37:45.858"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 567,
+      "method": "FireServer",
+      "time": "17:37:45.977"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.272034, 435.523529, 190.713837, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 574,
+      "method": "FireServer",
+      "time": "17:37:46.109"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 581,
+      "method": "FireServer",
+      "time": "17:37:46.252"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 331.220886, 435.529144, 190.496307, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 592,
+      "method": "FireServer",
+      "time": "17:37:46.610"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 599,
+      "method": "FireServer",
+      "time": "17:37:46.777"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.E, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 651,
+      "method": "FireServer",
+      "time": "17:37:48.427"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 127 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 817,
+      "method": "FireServer",
+      "time": "17:37:57.606"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 818,
+      "method": "FireServer",
+      "time": "17:37:57.627"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 325.271942, 435.527252, 178.393753, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 819,
+      "method": "FireServer",
+      "time": "17:37:57.928"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 824,
+      "method": "FireServer",
+      "time": "17:37:58.075"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 325.328552, 435.523621, 178.524521, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 829,
+      "method": "FireServer",
+      "time": "17:37:58.242"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 833,
+      "method": "FireServer",
+      "time": "17:37:58.349"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 325.403839, 435.529175, 178.484528, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 845,
+      "method": "FireServer",
+      "time": "17:37:58.712"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 857,
+      "method": "FireServer",
+      "time": "17:37:58.947"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 325.111969, 435.526703, 178.665024, 0.847045839, -0.15855594, 0.507319808, -0, 0.954470038, 0.298306733, -0.53151983, -0.252679467, 0.808479905 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 874,
+      "method": "FireServer",
+      "time": "17:37:59.310"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 887,
+      "method": "FireServer",
+      "time": "17:37:59.533"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 324.6633, 435.529388, 178.502457, 0.842364252, -0.158294469, 0.515136361, -0, 0.955887973, 0.293731481, -0.53890878, -0.247428894, 0.805205703 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 898,
+      "method": "FireServer",
+      "time": "17:37:59.744"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 904,
+      "method": "FireServer",
+      "time": "17:37:59.927"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 324.22879, 435.52652, 178.288864, 0.838426471, -0.158224225, 0.521542072, -1.49011612e-08, 0.956932068, 0.290311843, -0.545014739, -0.243405148, 0.802317202 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 909,
+      "method": "FireServer",
+      "time": "17:38:00.045"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 915,
+      "method": "FireServer",
+      "time": "17:38:00.144"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 324.218536, 435.530487, 178.225006, 0.838426471, -0.158224225, 0.521542072, -1.49011612e-08, 0.956932068, 0.290311843, -0.545014739, -0.243405148, 0.802317202 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 929,
+      "method": "FireServer",
+      "time": "17:38:00.547"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 946,
+      "method": "FireServer",
+      "time": "17:38:01.112"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 323.244629, 435.527588, 177.937454, 0.828903675, -0.158592537, 0.536439419, -0, 0.958969712, 0.283509046, -0.559391439, -0.235001683, 0.794893444 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 954,
+      "method": "FireServer",
+      "time": "17:38:01.427"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 960,
+      "method": "FireServer",
+      "time": "17:38:01.610"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 323.263916, 435.527222, 177.764847, 0.828059971, -0.158276394, 0.537833929, -0, 0.959322155, 0.282313973, -0.56063962, -0.233772904, 0.794376194 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 971,
+      "method": "FireServer",
+      "time": "17:38:02.026"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 976,
+      "method": "FireServer",
+      "time": "17:38:02.160"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 116 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1005,
+      "method": "FireServer",
+      "time": "17:38:02.807"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.E, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1025,
+      "method": "FireServer",
+      "time": "17:38:03.677"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 128 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1161,
+      "method": "FireServer",
+      "time": "17:38:14.121"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1163,
+      "method": "FireServer",
+      "time": "17:38:14.160"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 324.05899, 435.529724, 177.735107, 0.836078584, -0.158330545, 0.525265813, -0, 0.95744884, 0.288603216, -0.548609793, -0.241294965, 0.800502419 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1181,
+      "method": "FireServer",
+      "time": "17:38:14.676"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1191,
+      "method": "FireServer",
+      "time": "17:38:14.877"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 323.872986, 435.529358, 177.65065, 0.833805978, -0.158821449, 0.528718531, -0, 0.957723618, 0.287690043, -0.552057505, -0.239877671, 0.798555732 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1197,
+      "method": "FireServer",
+      "time": "17:38:15.078"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1204,
+      "method": "FireServer",
+      "time": "17:38:15.215"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 323.138947, 435.529572, 177.516403, 0.825266719, -0.160246328, 0.541531205, -0, 0.958898067, 0.283750743, -0.56474328, -0.234170049, 0.79134661 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1225,
+      "method": "FireServer",
+      "time": "17:38:15.858"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1230,
+      "method": "FireServer",
+      "time": "17:38:15.975"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 322.807861, 435.528625, 177.55864, 0.820533633, -0.161092624, 0.548428535, -0, 0.959464908, 0.281828344, -0.571598351, -0.23124963, 0.787273109 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1239,
+      "method": "FireServer",
+      "time": "17:38:16.243"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1246,
+      "method": "FireServer",
+      "time": "17:38:16.392"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 322.344757, 435.526062, 177.416977, 0.815728366, -0.161871701, 0.555324197, -0, 0.960045576, 0.279844075, -0.578435361, -0.228276744, 0.783136189 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1255,
+      "method": "FireServer",
+      "time": "17:38:16.594"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1262,
+      "method": "FireServer",
+      "time": "17:38:16.709"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 322.025543, 435.52832, 177.580765, 0.809277058, -0.163313344, 0.564268947, -0, 0.960576892, 0.2780146, -0.587427199, -0.224990845, 0.777372777 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1270,
+      "method": "FireServer",
+      "time": "17:38:16.943"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1277,
+      "method": "FireServer",
+      "time": "17:38:17.077"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 320.763489, 435.525391, 177.74118, 0.795116246, -0.165606901, 0.5834077, -0, 0.961993456, 0.273072749, -0.606457055, -0.217124581, 0.764896691 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1299,
+      "method": "FireServer",
+      "time": "17:38:17.760"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1301,
+      "method": "FireServer",
+      "time": "17:38:17.841"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 97 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1341,
+      "method": "FireServer",
+      "time": "17:38:19.138"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.E, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1351,
+      "method": "FireServer",
+      "time": "17:38:19.525"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 128 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1420,
+      "method": "FireServer",
+      "time": "17:38:25.622"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1421,
+      "method": "FireServer",
+      "time": "17:38:25.627"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.919189, 440.95993, 159.291153, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1428,
+      "method": "FireServer",
+      "time": "17:38:26.195"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1432,
+      "method": "FireServer",
+      "time": "17:38:26.326"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.9505, 440.901001, 159.333038, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1438,
+      "method": "FireServer",
+      "time": "17:38:26.626"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1440,
+      "method": "FireServer",
+      "time": "17:38:26.677"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.922363, 440.942108, 159.278702, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1442,
+      "method": "FireServer",
+      "time": "17:38:26.713"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1445,
+      "method": "FireServer",
+      "time": "17:38:26.776"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.939392, 440.919983, 159.256821, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1453,
+      "method": "FireServer",
+      "time": "17:38:26.960"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1461,
+      "method": "FireServer",
+      "time": "17:38:27.244"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.896088, 440.986328, 159.105545, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1493,
+      "method": "FireServer",
+      "time": "17:38:28.191"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1501,
+      "method": "FireServer",
+      "time": "17:38:28.345"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.940186, 440.89856, 159.254456, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1508,
+      "method": "FireServer",
+      "time": "17:38:28.530"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1515,
+      "method": "FireServer",
+      "time": "17:38:28.678"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 291.931702, 440.943665, 159.367599, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1529,
+      "method": "FireServer",
+      "time": "17:38:29.077"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1537,
+      "method": "FireServer",
+      "time": "17:38:29.252"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 291.157349, 440.881927, 160.510162, 0.671912372, -0.0292248167, 0.740053833, -0, 0.999221146, 0.0394593664, -0.740630686, -0.0265132356, 0.671389043 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1572,
+      "method": "FireServer",
+      "time": "17:38:30.211"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 288.190826, 440.853088, 161.531845, 0.652285397, -0.0299089681, 0.757383168, -0, 0.999221206, 0.0394591205, -0.757973492, -0.0257386081, 0.651777387 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1583,
+      "method": "FireServer",
+      "time": "17:38:30.410"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"Record Jump\" }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1585,
+      "method": "FireServer",
+      "time": "17:38:30.421"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1596,
+      "method": "FireServer",
+      "time": "17:38:30.625"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"ReportPing\", [\"ms\"] = 116 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1598,
+      "method": "FireServer",
+      "time": "17:38:30.638"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.S, [\"MousePos\"] = 296.960571, 442.076843, 181.530991, 0.652285397, -0.0299089681, 0.757383168, -0, 0.999221206, 0.0394591205, -0.757973492, -0.0257386081, 0.651777387 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1618,
+      "method": "FireServer",
+      "time": "17:38:30.976"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.Space, [\"MousePos\"] = 264.66983, 438.55014, 142.568893, 0.727990031, -0.0362167619, 0.684630454, -0, 0.998603702, 0.052825857, -0.685587764, -0.038456697, 0.726973534 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1633,
+      "method": "FireServer",
+      "time": "17:38:31.078"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"Record Jump\" }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1635,
+      "method": "FireServer",
+      "time": "17:38:31.089"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.Space, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1645,
+      "method": "FireServer",
+      "time": "17:38:31.275"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1678,
+      "method": "FireServer",
+      "time": "17:38:31.625"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 8.4808445, 629.598816, -306.939392, 0.853299916, 0.142337084, 0.501616895, -0, 0.96201992, -0.272979438, -0.521420538, 0.232933328, 0.82089144 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1703,
+      "method": "FireServer",
+      "time": "17:38:32.760"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"LeftClick\", [\"MousePos\"] = 40.5640831, 638.254944, -343.187012, 0.889004171, 0.127092481, 0.439908117, -0, 0.960709572, -0.277555615, -0.457899153, 0.246748105, 0.854074776 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1711,
+      "method": "FireServer",
+      "time": "17:38:32.991"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1722,
+      "method": "FireServer",
+      "time": "17:38:33.094"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"LeftClickRelease\", [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1728,
+      "method": "FireServer",
+      "time": "17:38:33.109"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.S, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1739,
+      "method": "FireServer",
+      "time": "17:38:33.457"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.S, [\"MousePos\"] = -18.3885059, 565.046509, -295.808044, 0.832007408, 0.0988197252, 0.545892298, -0, 0.98400712, -0.178129107, -0.554764628, 0.148204744, 0.818701148 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1762,
+      "method": "FireServer",
+      "time": "17:38:34.242"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.A, [\"MousePos\"] = 23.9395618, 456.915344, -200.591858, 0.814060211, 0.0119105447, 0.580658317, -9.31322575e-10, 0.999789715, -0.0205078255, -0.580780447, 0.0166946054, 0.813889027 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1769,
+      "method": "FireServer",
+      "time": "17:38:34.310"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.A, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1776,
+      "method": "FireServer",
+      "time": "17:38:34.694"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.S, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1786,
+      "method": "FireServer",
+      "time": "17:38:35.057"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.S, [\"MousePos\"] = 330.345245, 436.511932, 253.315048, 0.487686574, -0.288185835, 0.824081719, 1.49011612e-08, 0.94394505, 0.330102652, -0.873018801, -0.160986617, 0.460349321 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1805,
+      "method": "FireServer",
+      "time": "17:38:36.494"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Tick\"] = 1, [\"Goal\"] = \"KeyPress\", [\"Key\"] = Enum.KeyCode.D, [\"MousePos\"] = 330.814423, 436.514069, 254.993454, 0.477945328, -0.279053539, 0.832884967, -1.49011594e-08, 0.948195338, 0.31768769, -0.878389537, -0.151837364, 0.453185588 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1812,
+      "method": "FireServer",
+      "time": "17:38:36.675"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"Goal\"] = \"KeyRelease\", [\"Key\"] = Enum.KeyCode.D, [\"Tick\"] = 1 }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1816,
+      "method": "FireServer",
+      "time": "17:38:36.874"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "Communicate",
+    "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Communicate"
+  }
+}

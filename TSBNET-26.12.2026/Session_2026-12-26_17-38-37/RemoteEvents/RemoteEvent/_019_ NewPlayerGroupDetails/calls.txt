@@ -1,0 +1,15 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "NewPlayerGroupDetails"
+ Path    : game:GetService("RobloxReplicatedStorage").NewPlayerGroupDetails
+ Calls   : 1 total  |  0 outgoing  |  1 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#502  [17:37:44.489]  INCOMING   OnClientEvent     
+  Function Address : 0x73ec1040507d6d0b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["8064177049"] = { ["GermanLocalizationExpert"] = false, ["SpanishLocalizationExpert"] = false, ["Admin"] = false, ["Intern"] = false, ["FrenchLocalizationExpert"] = false, ["Star"] = false, ["PlaceCreator"] = false, ["BrazilianLocalizationExpert"] = false } }, ["n"] = 1 }
+  --------------------------------------------------------

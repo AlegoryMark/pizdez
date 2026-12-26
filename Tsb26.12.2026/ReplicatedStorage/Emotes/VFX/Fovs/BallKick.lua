@@ -1,0 +1,19 @@
+-- ModuleScript: BallKick
+-- Path: ReplicatedStorage/Emotes/VFX/Fovs/BallKick
+
+-- Decompiled with Potassium's decompiler.
+
+return {
+    [0] = 37,
+    [67] = 50,
+    [155] = 30,
+    [248] = 20,
+    [267] = 16,
+    [325] = 30,
+    [375] = 40,
+    [380] = 20,
+    [465] = 24,
+    [515] = 20,
+    [546] = 30,
+    [575] = 10
+};

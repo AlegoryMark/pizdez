@@ -1,0 +1,600 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "FishingRemote"
+ Path    : game:GetService("ReplicatedStorage").Fishing.FishingRemote
+ Calls   : 66 total  |  16 outgoing  |  50 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#001  [17:37:27.170]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#004  [17:37:27.440]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "cast", 316.6957092285156, 435.52752685546875, 180.56797790527344, 590607663, "Normal", ["n"] = 5 }
+  --------------------------------------------------------
+
+#013  [17:37:28.124]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#027  [17:37:29.024]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#163  [17:37:31.591]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#222  [17:37:32.974]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#236  [17:37:33.357]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#239  [17:37:33.424]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "cast", 398.8201904296875, 435.52752685546875, 179.01698303222656, 776462487, "Normal", ["n"] = 5 }
+  --------------------------------------------------------
+
+#241  [17:37:33.496]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "windup", ["n"] = 1 }
+  --------------------------------------------------------
+
+#253  [17:37:33.909]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "cast", 333.952392578125, 435.52752685546875, 178.49484252929688, 474128154, ["n"] = 3 }
+  --------------------------------------------------------
+
+#258  [17:37:34.023]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Justice_Coder">, "fish", ["n"] = 5 }
+  --------------------------------------------------------
+
+#282  [17:37:34.956]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#306  [17:37:36.140]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#310  [17:37:36.490]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "cast", 318.0894775390625, 435.52752685546875, 171.33787536621094, 1038667607, "Normal", ["n"] = 5 }
+  --------------------------------------------------------
+
+#311  [17:37:36.590]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#319  [17:37:37.757]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#322  [17:37:38.140]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "cast", 320.4088134765625, 435.52752685546875, 177.22433471679688, 552750631, "Gold", ["n"] = 5 }
+  --------------------------------------------------------
+
+#366  [17:37:40.728]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "hook", ["n"] = 1 }
+  --------------------------------------------------------
+
+#390  [17:37:41.623]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#409  [17:37:42.323]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#552  [17:37:45.590]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#602  [17:37:46.873]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#604  [17:37:46.884]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "catch", ["n"] = 3 }
+  --------------------------------------------------------
+
+#623  [17:37:47.290]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "cast", 317.1097717285156, 435.52752685546875, 171.10397338867188, 756798705, "Normal", ["n"] = 5 }
+  --------------------------------------------------------
+
+#643  [17:37:48.082]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "windup", ["n"] = 1 }
+  --------------------------------------------------------
+
+#653  [17:37:48.491]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "cast", 333.6749572753906, 435.52752685546875, 167.4991455078125, 544881118, ["n"] = 3 }
+  --------------------------------------------------------
+
+#660  [17:37:48.606]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Justice_Coder">, "fish", ["n"] = 5 }
+  --------------------------------------------------------
+
+#664  [17:37:48.790]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "fail", ["n"] = 2 }
+  --------------------------------------------------------
+
+#676  [17:37:49.506]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "snap", ["n"] = 2 }
+  --------------------------------------------------------
+
+#678  [17:37:49.690]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#736  [17:37:52.773]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#745  [17:37:53.189]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "cast", 382.3550720214844, 435.52752685546875, 171.50912475585938, 1058053474, "Normal", ["n"] = 5 }
+  --------------------------------------------------------
+
+#807  [17:37:56.690]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#810  [17:37:57.479]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "hook", ["n"] = 1 }
+  --------------------------------------------------------
+
+#828  [17:37:58.205]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#895  [17:37:59.706]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#913  [17:38:00.139]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "cast", 318.18310546875, 435.52752685546875, 178.5459442138672, 461455030, "Gold", ["n"] = 5 }
+  --------------------------------------------------------
+
+#951  [17:38:01.356]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#953  [17:38:01.405]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#977  [17:38:02.209]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "catch", ["n"] = 3 }
+  --------------------------------------------------------
+
+#1012  [17:38:03.228]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "windup", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1016  [17:38:03.339]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1022  [17:38:03.657]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "cast", 333.7757873535156, 435.52752685546875, 171.4997100830078, 379627828, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1026  [17:38:03.739]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "cast", 318.0404052734375, 435.52752685546875, 171.951416015625, 103735427, "Gold", ["n"] = 5 }
+  --------------------------------------------------------
+
+#1028  [17:38:03.773]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Justice_Coder">, "fish", ["n"] = 5 }
+  --------------------------------------------------------
+
+#1051  [17:38:05.324]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#1067  [17:38:08.523]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Matveika12366">, "stop", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1080  [17:38:09.556]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1129  [17:38:12.656]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1130  [17:38:12.789]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#1148  [17:38:13.992]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "hook", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1242  [17:38:16.291]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "ZASERTIVI">, "stop", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1302  [17:38:17.861]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "catch", ["n"] = 3 }
+  --------------------------------------------------------
+
+#1337  [17:38:19.040]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "windup", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1346  [17:38:19.422]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#1347  [17:38:19.457]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "cast", 333.8006896972656, 435.52752685546875, 172.50228881835938, 851477349, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1354  [17:38:19.572]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "Justice_Coder">, "fish", ["n"] = 5 }
+  --------------------------------------------------------
+
+#1364  [17:38:20.772]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1368  [17:38:21.189]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "cast", 318.33056640625, 435.52752685546875, 181.65634155273438, 554422864, "Diamond", ["n"] = 5 }
+  --------------------------------------------------------
+
+#1411  [17:38:25.494]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "hook", ["n"] = 1 }
+  --------------------------------------------------------
+
+#1450  [17:38:26.872]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "hook", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1545  [17:38:29.582]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "catch", ["n"] = 3 }
+  --------------------------------------------------------
+
+#1569  [17:38:30.121]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "neverGiveUp10050">, "windup", ["n"] = 2 }
+  --------------------------------------------------------
+
+#1592  [17:38:30.521]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "neverGiveUp10050">, "cast", 331.5462951660156, 435.52752685546875, 173.4939422607422, 540122035, "Gold", ["n"] = 5 }
+  --------------------------------------------------------
+
+#1802  [17:38:36.171]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "enot3693">, "catch", ["n"] = 4 }
+  --------------------------------------------------------
+
+#1813  [17:38:36.755]  INCOMING   OnClientEvent     
+  Function Address : 0xee4afd717a245c2b
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { <Player "neverGiveUp10050">, "stop", ["n"] = 2 }
+  --------------------------------------------------------

@@ -1,0 +1,199 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"JumpAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1589,
+      "method": "LoadAnimation",
+      "time": "17:38:30.423"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.06179999036248773,
+      "id": 1590,
+      "method": "Play",
+      "time": "17:38:30.423"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1600,
+      "method": "Stopped",
+      "time": "17:38:30.721"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0610999995842576,
+      "id": 1601,
+      "method": "Stop",
+      "time": "17:38:30.721"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"JumpAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1639,
+      "method": "LoadAnimation",
+      "time": "17:38:31.090"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.06389999180100858,
+      "id": 1640,
+      "method": "Play",
+      "time": "17:38:31.090"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1647,
+      "method": "Stopped",
+      "time": "17:38:31.371"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.06609999400097877,
+      "id": 1648,
+      "method": "Stop",
+      "time": "17:38:31.371"
+    }
+  ],
+  "subject": {
+    "class": "Animation",
+    "name": "JumpAnim",
+    "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate.jump.JumpAnim"
+  }
+}

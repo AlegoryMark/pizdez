@@ -1,0 +1,18 @@
+{
+  "class": "BindableFunction",
+  "dropped": 0,
+  "firstSeen": "17:37:47.774",
+  "incoming": 0,
+  "lastSeen": "17:37:47.774",
+  "name": "Event",
+  "outgoing": 1,
+  "path": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.Actors.Actor.Event",
+  "storedCalls": 1,
+  "totalCalls": 1,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main"
+    }
+  ]
+}

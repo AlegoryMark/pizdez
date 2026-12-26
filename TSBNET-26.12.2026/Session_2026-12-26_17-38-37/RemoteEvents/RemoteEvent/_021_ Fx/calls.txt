@@ -1,0 +1,96 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "Fx"
+ Path    : game:GetService("ReplicatedStorage").GingerbreadDrops.Fx
+ Calls   : 10 total  |  0 outgoing  |  10 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#1342  [17:38:19.174]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 64.23270416259766, 437.7544860839844, 43.216758728027344 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1343  [17:38:19.174]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie1", ["Player"] = <Player "kto_to20154">, ["Pos"] = 67.23744201660156, 437.7544860839844, 43.22565841674805 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1344  [17:38:19.305]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 59.68684387207031, 437.7544860839844, 44.5145149230957 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1349  [17:38:19.506]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie1", ["Player"] = <Player "kto_to20154">, ["Pos"] = 62.912353515625, 437.7544860839844, 50.13091278076172 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1350  [17:38:19.506]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 62.15850067138672, 437.7544860839844, 49.58646011352539 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1355  [17:38:19.605]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie1", ["Player"] = <Player "kto_to20154">, ["Pos"] = 57.18409729003906, 437.7544860839844, 51.42218780517578 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1356  [17:38:19.605]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 64.12615966796875, 437.7544860839844, 51.604331970214844 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1357  [17:38:19.606]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 56.379432678222656, 437.7544860839844, 51.31184387207031 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1361  [17:38:19.854]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie1", ["Player"] = <Player "kto_to20154">, ["Pos"] = 52.94179916381836, 437.7544860839844, 54.584999084472656 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1363  [17:38:20.688]  INCOMING   OnClientEvent     
+  Function Address : 0xab492ab6b72d5852
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Color"] = 1, 1, 1, ["Kind"] = "Cookie2", ["Player"] = <Player "kto_to20154">, ["Pos"] = 57.235782623291016, 437.7544860839844, 43.70389938354492 }, ["n"] = 1 }
+  --------------------------------------------------------

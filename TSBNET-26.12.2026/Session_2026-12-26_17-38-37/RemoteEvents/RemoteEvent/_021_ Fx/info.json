@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:38:19.174",
+  "incoming": 10,
+  "lastSeen": "17:38:20.688",
+  "name": "Fx",
+  "outgoing": 0,
+  "path": "game:GetService(\"ReplicatedStorage\").GingerbreadDrops.Fx",
+  "storedCalls": 10,
+  "totalCalls": 10,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    }
+  ]
+}

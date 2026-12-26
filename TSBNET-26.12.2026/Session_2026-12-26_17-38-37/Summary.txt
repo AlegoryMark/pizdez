@@ -1,0 +1,36 @@
+======================================================
+  NUCLIDE :: NetAnalyzer - Session Summary
+======================================================
+  Date     : 2026-12-26 17:37:26
+  Duration : 1:10
+  Player   : Justice_Coder
+  Place    : 10449761463   (JobId: 226e8409-2c86-4c4d-8f8c-f3aad0c354d6)
+
+  CAPTURE OVERVIEW
+    RemoteEvents          1,186 calls  |   10 targets  (416 out / 770 in)
+    RemoteFunctions          10 calls  |    1 targets  (10 out / 0 in)
+    Bindables                32 calls  |    2 targets  (32 out / 0 in)
+    AnimationEvents         589 calls  |    9 targets  589 anim
+
+  TOP TARGETS
+     1. [UnreliableRemoteEvent] ReelState - 803 calls  (201 out / 602 in)
+     2. [RemoteEvent] Communicate - 129 calls  (129 out / 0 in)
+     3. [RemoteEvent] Replication - 104 calls  (0 out / 104 in)
+     4. [RemoteEvent] Event - 70 calls  (70 out / 0 in)
+     5. [RemoteEvent] FishingRemote - 66 calls  (16 out / 50 in)
+     6. [BindableEvent] Event - 31 calls  (31 out / 0 in)
+     7. [RemoteEvent] Fx - 10 calls  (0 out / 10 in)
+     8. [RemoteFunction] PingRoundTrip - 10 calls  (10 out / 0 in)
+     9. [RemoteEvent] SendPlayerProfileSettings - 1 calls  (0 out / 1 in)
+    10. [BindableFunction] Event - 1 calls  (1 out / 0 in)
+    11. [RemoteEvent] NewPlayerCanManageDetails - 1 calls  (0 out / 1 in)
+    12. [RemoteEvent] CanChatWith - 1 calls  (0 out / 1 in)
+    13. [RemoteEvent] NewPlayerGroupDetails - 1 calls  (0 out / 1 in)
+    14. [Animation] Animation - 0 calls  (0 out / 0 in)
+    15. [Animation] FallAnim - 0 calls  (0 out / 0 in)
+
+  OUTPUT LAYOUT
+    RemoteEvents/<Class>/[NNN] <Name>/  ->  info.json, calls.json, calls.txt
+    RemoteFunctions/...   Bindables/...   AnimationEvents/...
+    AllCalls.json - every captured call, chronological
+======================================================

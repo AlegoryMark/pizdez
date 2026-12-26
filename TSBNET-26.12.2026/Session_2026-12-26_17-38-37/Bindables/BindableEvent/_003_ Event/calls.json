@@ -1,0 +1,598 @@
+{
+  "calls": [
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 3,
+      "method": "Fire",
+      "time": "17:37:27.179"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 12,
+      "method": "Fire",
+      "time": "17:37:27.828"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 22,
+      "method": "Fire",
+      "time": "17:37:28.693"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 166,
+      "method": "Fire",
+      "time": "17:37:31.693"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 210,
+      "method": "Fire",
+      "time": "17:37:32.428"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 217,
+      "method": "Fire",
+      "time": "17:37:32.711"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 248,
+      "method": "Fire",
+      "time": "17:37:33.795"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 257,
+      "method": "Fire",
+      "time": "17:37:34.011"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 316,
+      "method": "Fire",
+      "time": "17:37:37.327"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 318,
+      "method": "Fire",
+      "time": "17:37:37.661"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 320,
+      "method": "Fire",
+      "time": "17:37:37.845"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 321,
+      "method": "Fire",
+      "time": "17:37:38.060"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 325,
+      "method": "Fire",
+      "time": "17:37:38.545"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 337,
+      "method": "Fire",
+      "time": "17:37:39.331"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 350,
+      "method": "Fire",
+      "time": "17:37:39.830"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 365,
+      "method": "Fire",
+      "time": "17:37:40.479"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 387,
+      "method": "Fire",
+      "time": "17:37:41.545"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 632,
+      "method": "Fire",
+      "time": "17:37:47.476"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 663,
+      "method": "Fire",
+      "time": "17:37:48.710"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 677,
+      "method": "Fire",
+      "time": "17:37:49.675"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 679,
+      "method": "Fire",
+      "time": "17:37:49.893"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 682,
+      "method": "Fire",
+      "time": "17:37:50.141"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 694,
+      "method": "Fire",
+      "time": "17:37:50.726"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 719,
+      "method": "Fire",
+      "time": "17:37:52.009"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 740,
+      "method": "Fire",
+      "time": "17:37:52.860"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1050,
+      "method": "Fire",
+      "time": "17:38:05.117"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1057,
+      "method": "Fire",
+      "time": "17:38:06.359"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1062,
+      "method": "Fire",
+      "time": "17:38:07.060"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1075,
+      "method": "Fire",
+      "time": "17:38:08.910"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1365,
+      "method": "Fire",
+      "time": "17:38:20.959"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1686,
+      "method": "Fire",
+      "time": "17:38:31.943"
+    }
+  ],
+  "subject": {
+    "class": "BindableEvent",
+    "name": "Event",
+    "path": "game.Event"
+  }
+}

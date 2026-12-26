@@ -1,0 +1,372 @@
+-- ModuleScript: LensFlare
+-- Path: ReplicatedStorage/Resources/CosmicUtils/LensFlare
+
+-- Decompiled with Potassium's decompiler.
+
+local CollectionService = game:GetService("CollectionService");
+local HttpService = game:GetService("HttpService");
+game:GetService("ReplicatedStorage");
+local RunService = game:GetService("RunService");
+local script_Assets = script.Assets;
+local Configuration = require(game.ReplicatedStorage.Resources.CosmicUtils.Configuration);
+local NUMBER_OF_RAYCASTS = Configuration.NUMBER_OF_RAYCASTS;
+local RAYCAST_RADIUS = Configuration.RAYCAST_RADIUS;
+local TRANSPARENCY_THRESHOLD = Configuration.TRANSPARENCY_THRESHOLD;
+local Vector2_new_ret = Vector2.new(1920, 1080);
+local u1 = {
+    ColorBlend = 0,
+    Position = Vector3.new(1, 1, 1),
+    PositionMult = 1,
+    Rotates = false,
+    SizeFade = NumberSequence.new(1),
+    SquashFade = NumberSequence.new(0),
+    TransparencyFade = NumberSequence.new(0)
+};
+local table_create_ret = table.create(NUMBER_OF_RAYCASTS);
+local u2 = {
+    LensFlareStrength = 1,
+    LensFlareDistance = 0
+};
+local u3 = { "Size", "Squash", "Transparency", "LocalTransparencyModifier", "Color", "Rotation", "ZOffset", "Lifetime" };
+
+for i = 1, NUMBER_OF_RAYCASTS do
+    local v4 = 6.283185307179586 * ((i - 1) / NUMBER_OF_RAYCASTS);
+    table_create_ret[i] = { math.cos(v4) * RAYCAST_RADIUS, math.sin(v4) * RAYCAST_RADIUS };
+    local _ = i;
+end;
+
+local ParticleEmitter = Instance.new("ParticleEmitter");
+local Emit = ParticleEmitter.Emit;
+local Clear = ParticleEmitter.Clear;
+local u5 = {};
+u5.__index = u5;
+
+local function evalNumberSequence(p6: userdata, p7: number) -- Line: 100
+    if p7 == 0 then
+        return p6.Keypoints[1].Value;
+    end;
+
+    if p7 == 1 then
+        return p6.Keypoints[#p6.Keypoints].Value;
+    end;
+
+    for i = 1, #p6.Keypoints - 1 do
+        local v8 = p6.Keypoints[i];
+        local v9 = p6.Keypoints[i + 1];
+
+        if v8.Time <= p7 and p7 < v9.Time then
+            return v8.Value + (v9.Value - v8.Value) * ((p7 - v8.Time) / (v9.Time - v8.Time));
+        end;
+
+        local _ = i;
+    end;
+end;
+
+function u5.new(p10: userdata, p11: string, u12: userdata) -- Line: 126
+    -- upvalues: script_Assets (copy), u5 (copy), HttpService (copy), u2 (copy), u1 (copy), u3 (copy), CollectionService (copy), RunService (copy)
+    local v13 = script_Assets:FindFirstChild(p11);
+    local v14 = `LensFlare: No lens flare folder called {p11} under LensFlare.Assets`;
+    assert(v13, v14);
+    local Children = v13:GetChildren();
+    local u15 = setmetatable({}, u5);
+    local v16 = HttpService:GenerateGUID(false);
+    u15._id = v16;
+    u15.Enabled = true;
+    u15.Camera = p10;
+    u15.Part = u12;
+    u15.Attachments = table.create(#Children);
+    u15.FlareEmitters = table.create(#Children);
+    u15.Alpha = 0;
+    u15._forceRecompute = false;
+    local u17 = {};
+    local v18 = {};
+    local v19 = {};
+    local v20 = 1;
+    local v21 = {};
+
+    for i, v in u2 do
+        u17[i] = u12:GetAttribute(i) or v;
+        local v22 = u12:GetAttributeChangedSignal(i):Connect(function() -- Line: 158
+            -- upvalues: u12 (copy), i (copy), v (copy), u17 (copy), u15 (copy)
+            u17[i] = u12:GetAttribute(i) or v;
+            u15._forceRecompute = true;
+        end);
+        table.insert(v18, v22);
+    end;
+
+    v19[u12] = u17;
+
+    for _, v in Children do
+        if v:IsA("ParticleEmitter") then
+            local Attachment = Instance.new("Attachment");
+            Attachment.Name = `LensFlare_{p11}_{v.Name}`;
+            Attachment.Parent = p10;
+            u15.Attachments[v20] = Attachment;
+            v21[Attachment] = { Attachment.Position };
+            local Instance_fromExisting_ret = Instance.fromExisting(v);
+            Instance_fromExisting_ret.ZOffset = 0;
+            Instance_fromExisting_ret.Enabled = false;
+            Instance_fromExisting_ret.Parent = Attachment;
+            u15.FlareEmitters[v20] = Instance_fromExisting_ret;
+            local u23, v24 = (u12:IsA("BasePart") and u12.Color or Color3.new(1, 1, 1)):ToHSV();
+            local u25 = {};
+
+            for i, v2 in u1 do
+                u25[i] = Instance_fromExisting_ret:GetAttribute(i) or v2;
+                local v27 = Instance_fromExisting_ret:GetAttributeChangedSignal(i):Connect(function() -- Line: 200
+                    -- upvalues: Instance_fromExisting_ret (copy), i (copy), v2 (copy), u25 (copy), u15 (copy), u23 (copy)
+                    local v26 = Instance_fromExisting_ret:GetAttribute(i) or v2;
+                    u25[i] = v26;
+                    u15._forceRecompute = true;
+
+                    if i == "ColorBlend" then
+                        u25._color = ColorSequence.new(Color3.fromHSV(u23, v26, 1));
+                    end;
+                end);
+                table.insert(v18, v27);
+            end;
+
+            if u25.ColorBlend and u25.ColorBlend > 0 then
+                u25._color = ColorSequence.new(Color3.fromHSV(u23, v24 * u25.ColorBlend, 1));
+
+                if u12:IsA("BasePart") then
+                    local PropertyChangedSignal = u12:GetPropertyChangedSignal("Color");
+                    table.insert(v18, PropertyChangedSignal:Connect(function() -- Line: 222
+                        -- upvalues: u12 (copy), u25 (copy), u15 (copy)
+                        local v28, v29 = u12.Color:ToHSV();
+                        u25._color = ColorSequence.new(Color3.fromHSV(v28, v29 * u25.ColorBlend, 1));
+                        u15._forceRecompute = true;
+                    end));
+                end;
+            end;
+
+            local v30 = {};
+
+            for _, v2 in u3 do
+                v30[v2] = Instance_fromExisting_ret[v2];
+            end;
+
+            v19[Instance_fromExisting_ret] = u25;
+            v21[Instance_fromExisting_ret] = v30;
+            v20 = v20 + 1;
+        end;
+    end;
+
+    u15._attributeCache = v19;
+    u15._attributeConns = v18;
+    u15._propertyCache = v21;
+    local RaycastParams_new_ret = RaycastParams.new();
+    RaycastParams_new_ret.FilterDescendantsInstances = { u12, CollectionService:GetTagged("IgnoreLensFlare") };
+    RaycastParams_new_ret.FilterType = Enum.RaycastFilterType.Exclude;
+    RaycastParams_new_ret.IgnoreWater = true;
+    u15.RaycastParams = RaycastParams_new_ret;
+    u15._connections = {
+        CollectionServiceConn = CollectionService:GetInstanceAddedSignal("IgnoreLensFlare"):Connect(function(p31: userdata) -- Line: 263
+            -- upvalues: u15 (copy)
+            u15.RaycastParams:AddToFilter(p31);
+        end)
+    };
+    RunService:BindToRenderStep(`LensFlare_{v16}`, Enum.RenderPriority.Camera.Value + 10, function(p32: number) -- Line: 268
+        -- upvalues: u15 (copy)
+        if not u15.Enabled then
+            return;
+        end;
+
+        u15:Update(p32);
+    end);
+
+    return u15;
+end;
+
+function u5.Destroy(p33: table) -- Line: 277
+    -- upvalues: RunService (copy)
+    if not p33 then
+        return;
+    end;
+
+    for _, v in p33._connections do
+        v:Disconnect();
+    end;
+
+    for _, v in p33._attributeConns do
+        v:Disconnect();
+    end;
+
+    RunService:UnbindFromRenderStep((`LensFlare_{p33._id}`));
+
+    for _, v in p33.FlareEmitters do
+        v:Destroy();
+    end;
+
+    for _, v in p33.Attachments do
+        v:Destroy();
+    end;
+
+    table.clear(p33);
+    setmetatable(p33, nil);
+end;
+
+function u5.Update(p34: table, p35: number) -- Line: 309
+    -- upvalues: Vector2_new_ret (copy), table_create_ret (copy), TRANSPARENCY_THRESHOLD (copy), NUMBER_OF_RAYCASTS (copy), Clear (copy), Emit (copy), evalNumberSequence (copy)
+    local Camera = p34.Camera;
+    local Part = p34.Part;
+    local v36 = Part:IsA("Attachment") and Part.WorldPosition or Part.Position;
+    local v37 = v36 - Camera.CFrame.Position;
+    local vector_magnitude_ret = vector.magnitude(v37);
+    local _attributeCache = p34._attributeCache;
+    local _propertyCache = p34._propertyCache;
+    local v38 = _attributeCache[Part];
+    local LensFlareDistance = v38.LensFlareDistance;
+    local LensFlareStrength = v38.LensFlareStrength;
+
+    if LensFlareStrength and LensFlareStrength <= 0 then
+        return;
+    end;
+
+    if LensFlareDistance and (LensFlareDistance > 0 and LensFlareDistance < vector_magnitude_ret) then
+        return;
+    end;
+
+    local v39 = vector.angle(Camera.CFrame.LookVector, v37) / math.rad(Camera.DiagonalFieldOfView) * 2;
+    local math_clamp_ret = math.clamp(v39, 0, 1);
+
+    if LensFlareDistance and LensFlareDistance > 0 then
+        math_clamp_ret = math_clamp_ret + vector_magnitude_ret / LensFlareDistance;
+    end;
+
+    if math_clamp_ret >= 1 then
+        return;
+    end;
+
+    local v40 = Camera:WorldToViewportPoint(v36);
+    local Origin = Camera:ViewportPointToRay(v40.X, v40.Y, 1).Origin;
+    local Position = Camera.CFrame:ToObjectSpace(CFrame.new(Origin)).Position;
+    local RaycastParams2 = p34.RaycastParams;
+    local Magnitude = (Camera.ViewportSize / Vector2_new_ret).Magnitude;
+    local v41 = 0;
+
+    for _, v in table_create_ret do
+        local v42 = Camera:ViewportPointToRay(v40.X + v[1] * Magnitude, v40.Y + v[2] * Magnitude, 1);
+        local v43 = workspace:Raycast(v42.Origin, v42.Direction * vector_magnitude_ret, RaycastParams2);
+
+        if v43 then
+            local Instance2 = v43.Instance;
+
+            if Instance2:IsA("BasePart") and (TRANSPARENCY_THRESHOLD < Instance2.Transparency or TRANSPARENCY_THRESHOLD < Instance2.LocalTransparencyModifier) then
+                RaycastParams2:AddToFilter(Instance2);
+            else
+                v41 = v41 + 1;
+            end;
+        end;
+    end;
+
+    local v44 = v41 / NUMBER_OF_RAYCASTS;
+    local Attachments = p34.Attachments;
+    local FlareEmitters = p34.FlareEmitters;
+    local v45 = LensFlareStrength * (1 - math_clamp_ret) * (1 - v44);
+    local Alpha = p34.Alpha;
+
+    if v44 < 1 and math_clamp_ret < 1 then
+        if v45 == Alpha and not p34._forceRecompute then
+            for _, v in FlareEmitters do
+                Clear(v);
+                local v46 = _propertyCache[v];
+                local Lifetime = v46.Lifetime;
+                local NumberRange_new_ret = NumberRange.new(p35 * 3);
+
+                if Lifetime ~= NumberRange_new_ret then
+                    v.Lifetime = NumberRange_new_ret;
+                    v46.Lifetime = NumberRange_new_ret;
+                end;
+
+                Emit(v, 1);
+            end;
+
+            return;
+        end;
+
+        for i = 1, #FlareEmitters do
+            local v47 = Attachments[i];
+            local v48 = FlareEmitters[i];
+            Clear(v48);
+            local v49 = _attributeCache[v48];
+            local v50 = _propertyCache[v48];
+            local _ = v49.ColorBlend;
+            local _color = v49._color;
+            local Position2 = v49.Position;
+            local PositionMult = v49.PositionMult;
+            local Rotates = v49.Rotates;
+            local SizeFade = v49.SizeFade;
+            local SquashFade = v49.SquashFade;
+            local TransparencyFade = v49.TransparencyFade;
+            local v51 = Position.X * Position2.x * PositionMult;
+            local v52 = Position.Y * Position2.y * PositionMult;
+            vector.create(v51, v52, Position.Z);
+            v47.Position = vector.create(v51, v52, Position.Z);
+            local NumberSequence_new_ret = NumberSequence.new(evalNumberSequence(SizeFade, math_clamp_ret));
+            local NumberSequence_new_ret2 = NumberSequence.new(evalNumberSequence(SquashFade, math_clamp_ret));
+            local NumberSequence_new = NumberSequence.new;
+            local v53 = evalNumberSequence(TransparencyFade, math_clamp_ret);
+            local v54 = NumberSequence_new((math.lerp(v53, 1, v44)));
+            local v55 = 1 - LensFlareStrength;
+
+            if NumberSequence_new_ret ~= v50.Size then
+                v48.Size = NumberSequence_new_ret;
+                v50.Size = NumberSequence_new_ret;
+            end;
+
+            if NumberSequence_new_ret2 ~= v50.Squash then
+                v48.Squash = NumberSequence_new_ret2;
+                v50.Squash = NumberSequence_new_ret2;
+            end;
+
+            if v54 ~= v50.Transparency then
+                v48.Transparency = v54;
+                v50.Transparency = v54;
+            end;
+
+            if v55 ~= v50.LocalTransparencyModifier then
+                v48.LocalTransparencyModifier = 1 - LensFlareStrength;
+                v50.LocalTransparencyModifier = v55;
+            end;
+
+            if _color and _color ~= v50.Color then
+                v48.Color = _color;
+                v50.Color = _color;
+            end;
+
+            if Rotates then
+                local NumberRange_new = NumberRange.new;
+                local math_atan2_ret = math.atan2(Position.Y, Position.X);
+                local v56 = NumberRange_new((math.deg(math_atan2_ret)));
+
+                if v56 ~= v50.Rotation then
+                    v48.Rotation = v56;
+                    v50.Rotation = v56;
+                end;
+            end;
+
+            local math_min_ret = math.min(-v47.Position.Z * 0.8, 0);
+
+            if math_min_ret ~= v50.ZOffset then
+                v48.ZOffset = math_min_ret;
+                v50.ZOffset = math_min_ret;
+            end;
+
+            local Lifetime = v50.Lifetime;
+            local NumberRange_new_ret = NumberRange.new(p35 * 3);
+
+            if Lifetime ~= NumberRange_new_ret then
+                v48.Lifetime = NumberRange_new_ret;
+                v50.Lifetime = NumberRange_new_ret;
+            end;
+
+            Emit(v48, 1);
+            local _ = i;
+        end;
+    end;
+
+    p34.Alpha = v45;
+end;
+
+return u5;

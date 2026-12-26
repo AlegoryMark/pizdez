@@ -1,0 +1,33 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "table",
+          "value": "{ [\"8064177049\"] = { [\"GermanLocalizationExpert\"] = false, [\"SpanishLocalizationExpert\"] = false, [\"Admin\"] = false, [\"Intern\"] = false, [\"FrenchLocalizationExpert\"] = false, [\"Star\"] = false, [\"PlaceCreator\"] = false, [\"BrazilianLocalizationExpert\"] = false } }"
+        }
+      ],
+      "caller": {
+        "address": "0x73ec1040507d6d0b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 502,
+      "method": "OnClientEvent",
+      "time": "17:37:44.489"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "NewPlayerGroupDetails",
+    "path": "game:GetService(\"RobloxReplicatedStorage\").NewPlayerGroupDetails"
+  }
+}

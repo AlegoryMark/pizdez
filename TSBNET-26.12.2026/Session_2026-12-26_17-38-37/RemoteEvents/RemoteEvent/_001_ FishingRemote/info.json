@@ -1,0 +1,26 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:27.170",
+  "incoming": 50,
+  "lastSeen": "17:38:36.755",
+  "name": "FishingRemote",
+  "outgoing": 16,
+  "path": "game:GetService(\"ReplicatedStorage\").Fishing.FishingRemote",
+  "storedCalls": 66,
+  "totalCalls": 66,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client"
+    }
+  ]
+}

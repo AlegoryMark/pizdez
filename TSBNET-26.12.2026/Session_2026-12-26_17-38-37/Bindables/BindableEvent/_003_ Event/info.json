@@ -1,0 +1,18 @@
+{
+  "class": "BindableEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:27.179",
+  "incoming": 0,
+  "lastSeen": "17:38:31.943",
+  "name": "Event",
+  "outgoing": 31,
+  "path": "game.Event",
+  "storedCalls": 31,
+  "totalCalls": 31,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput"
+    }
+  ]
+}

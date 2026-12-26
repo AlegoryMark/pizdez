@@ -1,0 +1,96 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteFunction "PingRoundTrip"
+ Path    : game:GetService("ReplicatedStorage").Ranked.PingRoundTrip
+ Calls   : 10 total  |  10 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#010  [17:37:27.658]  OUTGOING   InvokeServer        (116.3 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#233  [17:37:33.140]  OUTGOING   InvokeServer        (117.8 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#375  [17:37:40.730]  OUTGOING   InvokeServer        (128.7 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#563  [17:37:45.773]  OUTGOING   InvokeServer        (84.4 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#816  [17:37:57.480]  OUTGOING   InvokeServer        (127.6 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1004  [17:38:02.690]  OUTGOING   InvokeServer        (116.2 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1160  [17:38:13.993]  OUTGOING   InvokeServer        (128.5 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1340  [17:38:19.041]  OUTGOING   InvokeServer        (97.2 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1419  [17:38:25.494]  OUTGOING   InvokeServer        (128.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1597  [17:38:30.522]  OUTGOING   InvokeServer        (115.9 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------

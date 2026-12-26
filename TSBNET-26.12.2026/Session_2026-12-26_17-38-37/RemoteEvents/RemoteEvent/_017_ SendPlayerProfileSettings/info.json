@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:43.623",
+  "incoming": 1,
+  "lastSeen": "17:37:43.623",
+  "name": "SendPlayerProfileSettings",
+  "outgoing": 0,
+  "path": "game:GetService(\"RobloxReplicatedStorage\").SendPlayerProfileSettings",
+  "storedCalls": 1,
+  "totalCalls": 1,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    }
+  ]
+}

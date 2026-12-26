@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:28.625",
+  "incoming": 104,
+  "lastSeen": "17:38:36.321",
+  "name": "Replication",
+  "outgoing": 0,
+  "path": "game:GetService(\"ReplicatedStorage\").Replication",
+  "storedCalls": 104,
+  "totalCalls": 104,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    }
+  ]
+}

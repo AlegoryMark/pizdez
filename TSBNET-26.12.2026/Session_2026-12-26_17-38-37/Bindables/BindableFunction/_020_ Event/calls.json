@@ -1,0 +1,41 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Part \"RootPart\">"
+        },
+        {
+          "index": 2,
+          "type": "table",
+          "value": "{ <Bone \"Bone\">, <Bone \"Bone.005.L\">, <Bone \"Bone.005.R\"> }"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 0.6641000072704628,
+      "id": 637,
+      "method": "Invoke",
+      "returned": "{ [\"Removed\"] = false, [\"Connections\"] = { [\"AttributeChanged\"] = Connection, [\"LightingAttributeChanged\"] = Connection }, [\"SimulationConnection\"] = Connection, [\"RootPart\"] = <Part \"RootPart\">, [\"Settings\"] = { [\"WindInfluence\"] = 0.5, [\"Gravity\"] = -5, 0, 0, [\"AnchorDepth\"] = 0, [\"ThrottleDistance\"] = 15, [\"Force\"] = 0, 0.20000000298023224, 0, [\"Radius\"] = 0.2, [\"AnchorsRotate\"] = false, [\"UpdateRate\"] = 60, [\"Damping\"] = 0.3, [\"Elasticity\"] = 0.5, [\"WindSpeed\"] = 8, [\"WindStrength\"] = 1, [\"ActivationDistance\"] = 45, [\"Stiffness\"] = 0.25, [\"WindDirection\"] = -1, -0, -0, [\"BlendWeight\"] = 1, [\"Inertia\"] = 0.3 }, [\"RemovedEvent\"] = <BindableEvent \"Event\">, [\"RootList\"] = { <Bone \"Bone\">, <Bone \"Bone.005.L\">, <Bone \"Bone.005.R\"> }, [\"Time\"] = 0, [\"InRange\"] = false, [\"ID\"] = 5204365, [\"ObjectScale\"] = 0.0005600672080649678, [\"WindPreviousPosition\"] = 0, 0, 0, [\"ParticleTrees\"] = { { [\"RestGravity\"] = 0, 0, 0, [\"Root\"] = <Bone \"Bone\">, [\"LocalCFrame\"] = -85.8130951, 442.54187, 36.835701, 0.265366167, -0.963906765, -0.0215572938, -0.000435025286, 0.0222392045, -0.999752581, 0.964147568, 0.2653099, 0.00548220845, [\"BoneTotalLength\"] = 0, [\"RootPart\"] = <Part \"RootPart\">, [\"ObjectMove\"] = 0, 0, 0, [\"RootWorldToLocal\"] = -12.7783365, -102.370209, 439.354248, 0.265366167, 0.963912964, 0.0212719552, -0.963906765, 0.265728563, -0.0165001675, -0.0215572938, -0.0161255933, 0.999637604, [\"LocalGravity\"] = -4.8928680419921875, 1.00331449508667, -0.23064708709716797, [\"Particles\"] = { {...}, {...}, {...}, {...}, {...}, {...} }, [\"ObjectPreviousPosition\"] = 0, 0, 0, [\"Force\"] = 0, 0, 0, [\"DistanceFromCamera\"] = 100, [\"WindOffset\"] = 140444.38028700257 }, { [\"RestGravity\"] = 0, 0, 0, [\"Root\"] = <Bone \"Bone.005.L\">, [\"LocalCFrame\"] = -85.9059372, 442.541992, 36.5632896, -0.0927906632, -0.995486736, 0.0199063271, 0.012199657, -0.0211277716, -0.999702334, 0.995610893, -0.0925201476, 0.0141050545, [\"BoneTotalLength\"] = 0, [\"RootPart\"] = <Part \"RootPart\">, [\"ObjectMove\"] = 0, 0, 0, [\"RootWorldToLocal\"] = -49.9512863, -72.5009079, 442.570831, 0.265486062, 0.963648021, -0.029994579, -0.964049399, 0.26570189, 0.00337900221, 0.0112257879, 0.0280191712, 0.999544322, [\"LocalGravity\"] = -4.5683817863464355, 0.8866326808929443, -1.8285980224609375, [\"Particles\"] = { {...}, {...}, {...}, {...}, {...}, {...} }, [\"ObjectPreviousPosition\"] = 0, 0, 0, [\"Force\"] = 0, 0, 0, [\"DistanceFromCamera\"] = 100, [\"WindOffset\"] = 333896.34622078633 }, { [\"RestGravity\"] = 0, 0, 0, [\"Root\"] = <Bone \"Bone.005.R\">, [\"LocalCFrame\"] = -85.7534714, 442.541748, 37.1172523, 0.589177728, -0.807945907, 0.00965432078, -0.0130134039, -0.0214352161, -0.999685526, 0.807898581, 0.58886683, -0.0231432728, [\"BoneTotalLength\"] = 0, [\"RootPart\"] = <Part \"RootPart\">, [\"ObjectMove\"] = 0, 0, 0, [\"RootWorldToLocal\"] = 26.2754498, -82.0380402, 443.072357, 0.265479416, 0.964049578, -0.0113602104, -0.963662267, 0.265697539, 0.0275681391, 0.0295954309, 0.0036286395, 0.999555349, [\"LocalGravity\"] = -4.591119766235352, 1.1372328996658325, 1.621209979057312, [\"Particles\"] = { {...}, {...}, {...}, {...}, {...}, {...} }, [\"ObjectPreviousPosition\"] = 0, 0, 0, [\"Force\"] = 0, 0, 0, [\"DistanceFromCamera\"] = 100, [\"WindOffset\"] = 630891.9589627095 } } }",
+      "time": "17:37:47.774"
+    }
+  ],
+  "subject": {
+    "class": "BindableFunction",
+    "name": "Event",
+    "path": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.Actors.Actor.Event"
+  }
+}

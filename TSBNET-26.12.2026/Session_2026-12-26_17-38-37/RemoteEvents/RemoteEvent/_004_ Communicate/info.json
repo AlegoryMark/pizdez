@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:27.527",
+  "incoming": 0,
+  "lastSeen": "17:38:36.874",
+  "name": "Communicate",
+  "outgoing": 129,
+  "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Communicate",
+  "storedCalls": 129,
+  "totalCalls": 129,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client"
+    }
+  ]
+}

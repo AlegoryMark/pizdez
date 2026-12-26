@@ -1,0 +1,636 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "Event"
+ Path    : game:GetService("ReplicatedStorage").Destruction.Event
+ Calls   : 70 total  |  70 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#002  [17:37:27.177]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#014  [17:37:28.179]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#036  [17:37:29.191]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#086  [17:37:30.192]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#146  [17:37:31.193]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#185  [17:37:32.196]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#231  [17:37:33.210]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#265  [17:37:34.213]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#286  [17:37:35.226]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#308  [17:37:36.227]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#315  [17:37:37.243]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#323  [17:37:38.244]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#334  [17:37:39.246]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#362  [17:37:40.261]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#380  [17:37:41.265]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#407  [17:37:42.277]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#450  [17:37:43.293]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#494  [17:37:44.308]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#543  [17:37:45.308]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#583  [17:37:46.310]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#629  [17:37:47.329]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#649  [17:37:48.345]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#671  [17:37:49.365]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#686  [17:37:50.374]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#706  [17:37:51.375]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#729  [17:37:52.392]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#752  [17:37:53.391]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#767  [17:37:54.409]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#787  [17:37:55.409]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#804  [17:37:56.411]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#809  [17:37:57.427]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#837  [17:37:58.441]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#882  [17:37:59.446]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#927  [17:38:00.458]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#956  [17:38:01.459]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#993  [17:38:02.475]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1019  [17:38:03.478]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1039  [17:38:04.491]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1052  [17:38:05.493]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1058  [17:38:06.509]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1063  [17:38:07.524]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1069  [17:38:08.528]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1079  [17:38:09.540]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1094  [17:38:10.542]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1110  [17:38:11.557]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1128  [17:38:12.558]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1141  [17:38:13.558]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1177  [17:38:14.578]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1217  [17:38:15.591]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1254  [17:38:16.592]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1294  [17:38:17.610]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1329  [17:38:18.626]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1359  [17:38:19.643]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1362  [17:38:20.658]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1371  [17:38:21.660]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1373  [17:38:22.675]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1396  [17:38:23.678]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1407  [17:38:24.691]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1422  [17:38:25.693]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1441  [17:38:26.711]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1479  [17:38:27.712]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1516  [17:38:28.726]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1556  [17:38:29.743]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1606  [17:38:30.743]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1682  [17:38:31.757]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1702  [17:38:32.759]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1752  [17:38:33.772]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1779  [17:38:34.771]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1801  [17:38:35.776]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------
+
+#1814  [17:38:36.791]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { "load", 0, ["n"] = 2 }
+  --------------------------------------------------------

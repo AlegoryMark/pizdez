@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:43.540",
+  "incoming": 1,
+  "lastSeen": "17:37:43.540",
+  "name": "CanChatWith",
+  "outgoing": 0,
+  "path": "game:GetService(\"RobloxReplicatedStorage\").CanChatWith",
+  "storedCalls": 1,
+  "totalCalls": 1,
+  "uniqueCallers": [
+    {
+      "name": "?",
+      "script": "(incoming)"
+    }
+  ]
+}

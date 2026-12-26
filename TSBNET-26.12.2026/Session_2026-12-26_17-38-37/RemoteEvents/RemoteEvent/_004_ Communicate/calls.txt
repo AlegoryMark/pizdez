@@ -1,0 +1,1167 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "Communicate"
+ Path    : game:GetService("Workspace").Live.Justice_Coder.Communicate
+ Calls   : 129 total  |  129 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#005  [17:37:27.527]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.D, ["MousePos"] = 357.839111, 442.361145, 213.227188, 0.977867126, 0.0782757476, -0.194032907, -0, 0.927380741, 0.374119133, 0.209226787, -0.365838796, 0.906855166 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#006  [17:37:27.643]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.W, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#011  [17:37:27.774]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 116 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#015  [17:37:28.278]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.W, ["MousePos"] = 349.704315, 439.275543, 218.770523, 0.91180104, -0.293548524, 0.287137955, -0, 0.699258029, 0.71486944, -0.410632372, -0.651818693, 0.63758415 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#029  [17:37:29.063]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 381.081848, 438.968842, 207.62236, 0.968917727, 0.180821508, -0.168825582, -0, 0.682445467, 0.730936646, 0.247383282, -0.708217502, 0.661233485 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#030  [17:37:29.093]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.D, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#031  [17:37:29.093]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.W, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#038  [17:37:29.227]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.W, ["MousePos"] = 379.260834, 438.67041, 205.096375, 0.990257859, -0.0999175832, 0.0969847962, -0, 0.69649756, 0.717559278, -0.139246449, -0.710568726, 0.689712048 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#044  [17:37:29.376]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#046  [17:37:29.479]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.W, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#057  [17:37:29.643]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 373.809723, 438.667389, 201.402039, 0.932473898, -0.26404193, 0.246524617, -1.49011612e-08, 0.682444811, 0.730937243, -0.361237466, -0.681579888, 0.636361897 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#065  [17:37:29.682]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.W, ["MousePos"] = 373.69754, 438.667114, 201.513306, 0.932473898, -0.26404193, 0.246524617, -1.49011612e-08, 0.682444811, 0.730937243, -0.361237466, -0.681579888, 0.636361897 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#093  [17:37:30.377]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#137  [17:37:30.949]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 342.553253, 435.53064, 199.967255, 0.73368454, -0.442574501, 0.515591741, -2.98023188e-08, 0.758791983, 0.651333153, -0.679490268, -0.477873087, 0.556713939 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#148  [17:37:31.259]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#153  [17:37:31.443]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.W, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#168  [17:37:31.745]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "LeftClick", ["MousePos"] = 337.037445, 436.213165, 198.425354, 0.884596229, 0.369961232, -0.28393361, -0, 0.608832181, 0.793299079, 0.466357827, -0.701749384, 0.538570583 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#170  [17:37:31.845]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#191  [17:37:32.244]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.W, ["MousePos"] = 337.059875, 436.211884, 199.417847, 0.831459045, 0.442770123, -0.335604578, 1.49011594e-08, 0.604055166, 0.796942592, 0.55558598, -0.662625134, 0.502247155 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#202  [17:37:32.310]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.W, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#234  [17:37:33.258]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 117 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#237  [17:37:33.370]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.E, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#295  [17:37:35.645]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.RightControl, ["MousePos"] = 316.492188, 438.572083, 207.455597, -0.21059835, -0.211101413, 0.95450753, -0, 0.97640568, 0.215944469, -0.97757268, 0.0454775505, -0.205629423 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#304  [17:37:35.979]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.RightControl, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#313  [17:37:37.013]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.K, ["MousePos"] = 307.884521, 435.527679, 176.712265, 0.54955858, -0.174522057, 0.817023516, -7.45057971e-09, 0.977938175, 0.208894596, -0.83545512, -0.114799827, 0.53743434 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#314  [17:37:37.143]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.K, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#342  [17:37:39.614]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["guis"] = { <ScreenGui "RankedPlayerList">, <ScreenGui "TopbarCentered">, <ScreenGui "ControllerSelection">, <ScreenGui "serverlist">, <ScreenGui "Version">, <ScreenGui "ShiftLock">, <ScreenGui "TopbarCenteredClipped">, <ScreenGui "MobileJunk">, <ScreenGui "ChristmasShopGui">, <ScreenGui "Gifting">, <ScreenGui "Emotes">, <ScreenGui "Cosmetics">, <ScreenGui "TopbarStandard">, <ScreenGui "Ranked">, <ScreenGui "ProximityPrompts">, <ScreenGui "ExtraSettings">, <ScreenGui "Notifications">, <ScreenGui "CharacterData">, <ScreenGui "BattlePass">, <ScreenGui "TreeDonationGui">, <ScreenGui "TreeVignette">, <ScreenGui "GingerbreadHUD">, <ScreenGui "TopbarStandardClipped">, <ScreenGui "ChristmasShopFx">, <ScreenGui "ChristmasShopFx">, <ScreenGui "Lock">, <ScreenGui "Bar">, <ScreenGui "Hotbar"> }, ["Goal"] = "Delete Guis", ["caller"] = <ScreenGui "Emotes"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#347  [17:37:39.744]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.B, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#364  [17:37:40.379]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.B, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#376  [17:37:40.858]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 128 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#377  [17:37:40.864]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#381  [17:37:41.277]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 332.324677, 435.525299, 191.196091, 0.71438086, -0.331515163, 0.616244853, -0, 0.880655408, 0.473757476, -0.699757099, -0.338443279, 0.62912333 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#385  [17:37:41.463]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#391  [17:37:41.629]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 332.255707, 435.527618, 191.173111, 0.70824945, -0.334455758, 0.621709049, -0, 0.880654812, 0.473758668, -0.7059623, -0.335539311, 0.623723269 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#395  [17:37:41.777]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#415  [17:37:42.445]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.879303, 435.529449, 190.993698, 0.705596328, -0.330147475, 0.627006114, -1.49011612e-08, 0.884834468, 0.465905875, -0.708614111, -0.328741461, 0.624335825 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#468  [17:37:43.746]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#482  [17:37:44.009]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.003235, 435.529755, 190.503586, 0.697194576, -0.322826743, 0.640080273, -1.49011594e-08, 0.892867088, 0.450320601, -0.71688199, -0.313961089, 0.622502029 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#496  [17:37:44.345]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#522  [17:37:44.797]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.145447, 435.530548, 190.574722, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#536  [17:37:45.128]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#546  [17:37:45.412]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.190613, 435.52597, 190.560257, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#554  [17:37:45.646]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#560  [17:37:45.830]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.302063, 435.526093, 190.6866, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#564  [17:37:45.858]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 84 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#567  [17:37:45.977]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#574  [17:37:46.109]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.272034, 435.523529, 190.713837, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#581  [17:37:46.252]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#592  [17:37:46.610]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 331.220886, 435.529144, 190.496307, 0.697123349, -0.322023422, 0.640562356, 2.98023188e-08, 0.893453181, 0.449156582, -0.716951311, -0.313117504, 0.622846961 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#599  [17:37:46.777]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#651  [17:37:48.427]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.E, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#817  [17:37:57.606]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 127 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#818  [17:37:57.627]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#819  [17:37:57.928]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 325.271942, 435.527252, 178.393753, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#824  [17:37:58.075]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#829  [17:37:58.242]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 325.328552, 435.523621, 178.524521, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#833  [17:37:58.349]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#845  [17:37:58.712]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 325.403839, 435.529175, 178.484528, 0.851394832, -0.156197578, 0.500728726, 1.49011612e-08, 0.954632044, 0.297788322, -0.524525464, -0.25353545, 0.812768638 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#857  [17:37:58.947]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#874  [17:37:59.310]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 325.111969, 435.526703, 178.665024, 0.847045839, -0.15855594, 0.507319808, -0, 0.954470038, 0.298306733, -0.53151983, -0.252679467, 0.808479905 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#887  [17:37:59.533]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#898  [17:37:59.744]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 324.6633, 435.529388, 178.502457, 0.842364252, -0.158294469, 0.515136361, -0, 0.955887973, 0.293731481, -0.53890878, -0.247428894, 0.805205703 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#904  [17:37:59.927]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#909  [17:38:00.045]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 324.22879, 435.52652, 178.288864, 0.838426471, -0.158224225, 0.521542072, -1.49011612e-08, 0.956932068, 0.290311843, -0.545014739, -0.243405148, 0.802317202 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#915  [17:38:00.144]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#929  [17:38:00.547]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 324.218536, 435.530487, 178.225006, 0.838426471, -0.158224225, 0.521542072, -1.49011612e-08, 0.956932068, 0.290311843, -0.545014739, -0.243405148, 0.802317202 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#946  [17:38:01.112]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#954  [17:38:01.427]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 323.244629, 435.527588, 177.937454, 0.828903675, -0.158592537, 0.536439419, -0, 0.958969712, 0.283509046, -0.559391439, -0.235001683, 0.794893444 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#960  [17:38:01.610]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#971  [17:38:02.026]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 323.263916, 435.527222, 177.764847, 0.828059971, -0.158276394, 0.537833929, -0, 0.959322155, 0.282313973, -0.56063962, -0.233772904, 0.794376194 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#976  [17:38:02.160]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1005  [17:38:02.807]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 116 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1025  [17:38:03.677]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.E, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1161  [17:38:14.121]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 128 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1163  [17:38:14.160]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1181  [17:38:14.676]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 324.05899, 435.529724, 177.735107, 0.836078584, -0.158330545, 0.525265813, -0, 0.95744884, 0.288603216, -0.548609793, -0.241294965, 0.800502419 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1191  [17:38:14.877]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1197  [17:38:15.078]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 323.872986, 435.529358, 177.65065, 0.833805978, -0.158821449, 0.528718531, -0, 0.957723618, 0.287690043, -0.552057505, -0.239877671, 0.798555732 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1204  [17:38:15.215]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1225  [17:38:15.858]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 323.138947, 435.529572, 177.516403, 0.825266719, -0.160246328, 0.541531205, -0, 0.958898067, 0.283750743, -0.56474328, -0.234170049, 0.79134661 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1230  [17:38:15.975]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1239  [17:38:16.243]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 322.807861, 435.528625, 177.55864, 0.820533633, -0.161092624, 0.548428535, -0, 0.959464908, 0.281828344, -0.571598351, -0.23124963, 0.787273109 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1246  [17:38:16.392]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1255  [17:38:16.594]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 322.344757, 435.526062, 177.416977, 0.815728366, -0.161871701, 0.555324197, -0, 0.960045576, 0.279844075, -0.578435361, -0.228276744, 0.783136189 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1262  [17:38:16.709]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1270  [17:38:16.943]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 322.025543, 435.52832, 177.580765, 0.809277058, -0.163313344, 0.564268947, -0, 0.960576892, 0.2780146, -0.587427199, -0.224990845, 0.777372777 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1277  [17:38:17.077]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1299  [17:38:17.760]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 320.763489, 435.525391, 177.74118, 0.795116246, -0.165606901, 0.5834077, -0, 0.961993456, 0.273072749, -0.606457055, -0.217124581, 0.764896691 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1301  [17:38:17.841]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1341  [17:38:19.138]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 97 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1351  [17:38:19.525]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.E, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1420  [17:38:25.622]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 128 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1421  [17:38:25.627]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1428  [17:38:26.195]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.919189, 440.95993, 159.291153, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1432  [17:38:26.326]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1438  [17:38:26.626]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.9505, 440.901001, 159.333038, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1440  [17:38:26.677]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1442  [17:38:26.713]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.922363, 440.942108, 159.278702, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1445  [17:38:26.776]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1453  [17:38:26.960]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.939392, 440.919983, 159.256821, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1461  [17:38:27.244]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1493  [17:38:28.191]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.896088, 440.986328, 159.105545, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1501  [17:38:28.345]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1508  [17:38:28.530]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.940186, 440.89856, 159.254456, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1515  [17:38:28.678]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1529  [17:38:29.077]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 291.931702, 440.943665, 159.367599, 0.678346694, -0.0289926827, 0.734169781, -0, 0.999221265, 0.0394596793, -0.734741986, -0.0267673433, 0.677818418 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1537  [17:38:29.252]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1572  [17:38:30.211]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 291.157349, 440.881927, 160.510162, 0.671912372, -0.0292248167, 0.740053833, -0, 0.999221146, 0.0394593664, -0.740630686, -0.0265132356, 0.671389043 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1583  [17:38:30.410]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 288.190826, 440.853088, 161.531845, 0.652285397, -0.0299089681, 0.757383168, -0, 0.999221206, 0.0394591205, -0.757973492, -0.0257386081, 0.651777387 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1585  [17:38:30.421]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "Record Jump" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1596  [17:38:30.625]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1598  [17:38:30.638]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "ReportPing", ["ms"] = 116 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1618  [17:38:30.976]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.S, ["MousePos"] = 296.960571, 442.076843, 181.530991, 0.652285397, -0.0299089681, 0.757383168, -0, 0.999221206, 0.0394591205, -0.757973492, -0.0257386081, 0.651777387 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1633  [17:38:31.078]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.Space, ["MousePos"] = 264.66983, 438.55014, 142.568893, 0.727990031, -0.0362167619, 0.684630454, -0, 0.998603702, 0.052825857, -0.685587764, -0.038456697, 0.726973534 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1635  [17:38:31.089]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "Record Jump" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1645  [17:38:31.275]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.Space, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1678  [17:38:31.625]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1703  [17:38:32.760]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 8.4808445, 629.598816, -306.939392, 0.853299916, 0.142337084, 0.501616895, -0, 0.96201992, -0.272979438, -0.521420538, 0.232933328, 0.82089144 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1711  [17:38:32.991]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "LeftClick", ["MousePos"] = 40.5640831, 638.254944, -343.187012, 0.889004171, 0.127092481, 0.439908117, -0, 0.960709572, -0.277555615, -0.457899153, 0.246748105, 0.854074776 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1722  [17:38:33.094]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1728  [17:38:33.109]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "LeftClickRelease", ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1739  [17:38:33.457]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.S, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1762  [17:38:34.242]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.S, ["MousePos"] = -18.3885059, 565.046509, -295.808044, 0.832007408, 0.0988197252, 0.545892298, -0, 0.98400712, -0.178129107, -0.554764628, 0.148204744, 0.818701148 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1769  [17:38:34.310]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.A, ["MousePos"] = 23.9395618, 456.915344, -200.591858, 0.814060211, 0.0119105447, 0.580658317, -9.31322575e-10, 0.999789715, -0.0205078255, -0.580780447, 0.0166946054, 0.813889027 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1776  [17:38:34.694]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.A, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1786  [17:38:35.057]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.S, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1805  [17:38:36.494]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.S, ["MousePos"] = 330.345245, 436.511932, 253.315048, 0.487686574, -0.288185835, 0.824081719, 1.49011612e-08, 0.94394505, 0.330102652, -0.873018801, -0.160986617, 0.460349321 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1812  [17:38:36.675]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Tick"] = 1, ["Goal"] = "KeyPress", ["Key"] = Enum.KeyCode.D, ["MousePos"] = 330.814423, 436.514069, 254.993454, 0.477945328, -0.279053539, 0.832884967, -1.49011594e-08, 0.948195338, 0.31768769, -0.878389537, -0.151837364, 0.453185588 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1816  [17:38:36.874]  OUTGOING   FireServer        
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { { ["Goal"] = "KeyRelease", ["Key"] = Enum.KeyCode.D, ["Tick"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------

@@ -1,0 +1,24 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : Animation "Animation"
+ Path    : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.ImageLabel.3.ViewportFrame.WorldModel.Preview.Animation
+ Calls   : 2 total  |  0 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#345  [17:37:39.614]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.LocalScript
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#359  [17:37:40.245]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.LocalScript
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------

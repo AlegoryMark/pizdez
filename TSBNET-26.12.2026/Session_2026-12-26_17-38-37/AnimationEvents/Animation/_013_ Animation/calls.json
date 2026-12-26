@@ -1,0 +1,55 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.LocalScript",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.011199997970834374,
+      "id": 344,
+      "method": "Play",
+      "time": "17:37:39.614"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.LocalScript",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.005699999746866524,
+      "id": 358,
+      "method": "Stop",
+      "time": "17:37:40.245"
+    }
+  ],
+  "subject": {
+    "class": "Animation",
+    "name": "Animation",
+    "path": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.ImageLabel.2.ViewportFrame.WorldModel.Preview.Animation"
+  }
+}

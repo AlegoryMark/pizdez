@@ -1,0 +1,24 @@
+-- ModuleScript: Services
+-- Path: ReplicatedStorage/Emotes/VFX/Lib2/Services
+
+-- Decompiled with Potassium's decompiler.
+
+return {
+    rs = game:GetService("ReplicatedStorage"),
+    rf = game:GetService("ReplicatedFirst"),
+    ts = game:GetService("TweenService"),
+    ps = game:GetService("PhysicsService"),
+    ss = game:GetService("ServerStorage"),
+    sss = game:GetService("ServerScriptService"),
+    l = game:GetService("Lighting"),
+    ms = game:GetService("MaterialService"),
+    mps = game:GetService("MarketplaceService"),
+    d = game:GetService("Debris"),
+    p = game:GetService("Players"),
+    uis = game:GetService("UserInputService"),
+    RS = game:GetService("RunService"),
+    SS = game:GetService("SoundService"),
+    cs = game:GetService("CollectionService"),
+    CAS = game:GetService("ContextActionService"),
+    http = game:GetService("HttpService")
+};

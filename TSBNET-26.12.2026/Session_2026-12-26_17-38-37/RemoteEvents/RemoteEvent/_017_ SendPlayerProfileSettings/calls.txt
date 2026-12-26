@@ -1,0 +1,15 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "SendPlayerProfileSettings"
+ Path    : game:GetService("RobloxReplicatedStorage").SendPlayerProfileSettings
+ Calls   : 1 total  |  0 outgoing  |  1 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#460  [17:37:43.623]  INCOMING   OnClientEvent     
+  Function Address : 0x0cb573c07831fe19
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { "8064177049", { ["isInExperienceNameEnabled"] = false }, ["n"] = 2 }
+  --------------------------------------------------------

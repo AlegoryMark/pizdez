@@ -1,0 +1,209 @@
+{
+  "calls": [
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 116.26489998889156,
+      "id": 10,
+      "method": "InvokeServer",
+      "time": "17:37:27.658"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 117.75990000751335,
+      "id": 233,
+      "method": "InvokeServer",
+      "time": "17:37:33.140"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 128.66390000272077,
+      "id": 375,
+      "method": "InvokeServer",
+      "time": "17:37:40.730"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 84.42689999355935,
+      "id": 563,
+      "method": "InvokeServer",
+      "time": "17:37:45.773"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 127.57540000893641,
+      "id": 816,
+      "method": "InvokeServer",
+      "time": "17:37:57.480"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 116.1844000016572,
+      "id": 1004,
+      "method": "InvokeServer",
+      "time": "17:38:02.690"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 128.4841000015149,
+      "id": 1160,
+      "method": "InvokeServer",
+      "time": "17:38:13.993"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 97.22110000438988,
+      "id": 1340,
+      "method": "InvokeServer",
+      "time": "17:38:19.041"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 127.96050000179093,
+      "id": 1419,
+      "method": "InvokeServer",
+      "time": "17:38:25.494"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "duration_ms": 115.9475000022212,
+      "id": 1597,
+      "method": "InvokeServer",
+      "time": "17:38:30.522"
+    }
+  ],
+  "subject": {
+    "class": "RemoteFunction",
+    "name": "PingRoundTrip",
+    "path": "game:GetService(\"ReplicatedStorage\").Ranked.PingRoundTrip"
+  }
+}

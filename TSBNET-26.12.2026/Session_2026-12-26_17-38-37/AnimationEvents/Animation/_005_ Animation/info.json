@@ -1,0 +1,30 @@
+{
+  "class": "Animation",
+  "dropped": 0,
+  "firstSeen": "17:37:27.658",
+  "incoming": 0,
+  "lastSeen": "17:38:36.826",
+  "name": "Animation",
+  "outgoing": 0,
+  "path": "game.Animation",
+  "storedCalls": 390,
+  "totalCalls": 390,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Core"
+    },
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerGui.Emotes.LocalScript"
+    }
+  ]
+}

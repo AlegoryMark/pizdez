@@ -1,0 +1,2109 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 2,
+      "method": "FireServer",
+      "time": "17:37:27.177"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 14,
+      "method": "FireServer",
+      "time": "17:37:28.179"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 36,
+      "method": "FireServer",
+      "time": "17:37:29.191"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 86,
+      "method": "FireServer",
+      "time": "17:37:30.192"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 146,
+      "method": "FireServer",
+      "time": "17:37:31.193"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 185,
+      "method": "FireServer",
+      "time": "17:37:32.196"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 231,
+      "method": "FireServer",
+      "time": "17:37:33.210"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 265,
+      "method": "FireServer",
+      "time": "17:37:34.213"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 286,
+      "method": "FireServer",
+      "time": "17:37:35.226"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 308,
+      "method": "FireServer",
+      "time": "17:37:36.227"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 315,
+      "method": "FireServer",
+      "time": "17:37:37.243"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 323,
+      "method": "FireServer",
+      "time": "17:37:38.244"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 334,
+      "method": "FireServer",
+      "time": "17:37:39.246"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 362,
+      "method": "FireServer",
+      "time": "17:37:40.261"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 380,
+      "method": "FireServer",
+      "time": "17:37:41.265"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 407,
+      "method": "FireServer",
+      "time": "17:37:42.277"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 450,
+      "method": "FireServer",
+      "time": "17:37:43.293"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 494,
+      "method": "FireServer",
+      "time": "17:37:44.308"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 543,
+      "method": "FireServer",
+      "time": "17:37:45.308"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 583,
+      "method": "FireServer",
+      "time": "17:37:46.310"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 629,
+      "method": "FireServer",
+      "time": "17:37:47.329"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 649,
+      "method": "FireServer",
+      "time": "17:37:48.345"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 671,
+      "method": "FireServer",
+      "time": "17:37:49.365"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 686,
+      "method": "FireServer",
+      "time": "17:37:50.374"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 706,
+      "method": "FireServer",
+      "time": "17:37:51.375"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 729,
+      "method": "FireServer",
+      "time": "17:37:52.392"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 752,
+      "method": "FireServer",
+      "time": "17:37:53.391"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 767,
+      "method": "FireServer",
+      "time": "17:37:54.409"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 787,
+      "method": "FireServer",
+      "time": "17:37:55.409"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 804,
+      "method": "FireServer",
+      "time": "17:37:56.411"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 809,
+      "method": "FireServer",
+      "time": "17:37:57.427"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 837,
+      "method": "FireServer",
+      "time": "17:37:58.441"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 882,
+      "method": "FireServer",
+      "time": "17:37:59.446"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 927,
+      "method": "FireServer",
+      "time": "17:38:00.458"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 956,
+      "method": "FireServer",
+      "time": "17:38:01.459"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 993,
+      "method": "FireServer",
+      "time": "17:38:02.475"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1019,
+      "method": "FireServer",
+      "time": "17:38:03.478"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1039,
+      "method": "FireServer",
+      "time": "17:38:04.491"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1052,
+      "method": "FireServer",
+      "time": "17:38:05.493"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1058,
+      "method": "FireServer",
+      "time": "17:38:06.509"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1063,
+      "method": "FireServer",
+      "time": "17:38:07.524"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1069,
+      "method": "FireServer",
+      "time": "17:38:08.528"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1079,
+      "method": "FireServer",
+      "time": "17:38:09.540"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1094,
+      "method": "FireServer",
+      "time": "17:38:10.542"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1110,
+      "method": "FireServer",
+      "time": "17:38:11.557"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1128,
+      "method": "FireServer",
+      "time": "17:38:12.558"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1141,
+      "method": "FireServer",
+      "time": "17:38:13.558"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1177,
+      "method": "FireServer",
+      "time": "17:38:14.578"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1217,
+      "method": "FireServer",
+      "time": "17:38:15.591"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1254,
+      "method": "FireServer",
+      "time": "17:38:16.592"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1294,
+      "method": "FireServer",
+      "time": "17:38:17.610"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1329,
+      "method": "FireServer",
+      "time": "17:38:18.626"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1359,
+      "method": "FireServer",
+      "time": "17:38:19.643"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1362,
+      "method": "FireServer",
+      "time": "17:38:20.658"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1371,
+      "method": "FireServer",
+      "time": "17:38:21.660"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1373,
+      "method": "FireServer",
+      "time": "17:38:22.675"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1396,
+      "method": "FireServer",
+      "time": "17:38:23.678"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1407,
+      "method": "FireServer",
+      "time": "17:38:24.691"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1422,
+      "method": "FireServer",
+      "time": "17:38:25.693"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1441,
+      "method": "FireServer",
+      "time": "17:38:26.711"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1479,
+      "method": "FireServer",
+      "time": "17:38:27.712"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1516,
+      "method": "FireServer",
+      "time": "17:38:28.726"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1556,
+      "method": "FireServer",
+      "time": "17:38:29.743"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1606,
+      "method": "FireServer",
+      "time": "17:38:30.743"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1682,
+      "method": "FireServer",
+      "time": "17:38:31.757"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1702,
+      "method": "FireServer",
+      "time": "17:38:32.759"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1752,
+      "method": "FireServer",
+      "time": "17:38:33.772"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1779,
+      "method": "FireServer",
+      "time": "17:38:34.771"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1801,
+      "method": "FireServer",
+      "time": "17:38:35.776"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"load\""
+        },
+        {
+          "index": 2,
+          "type": "number",
+          "value": "0"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1814,
+      "method": "FireServer",
+      "time": "17:38:36.791"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "Event",
+    "path": "game:GetService(\"ReplicatedStorage\").Destruction.Event"
+  }
+}

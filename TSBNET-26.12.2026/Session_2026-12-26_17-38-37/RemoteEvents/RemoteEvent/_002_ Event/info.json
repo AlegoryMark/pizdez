@@ -1,0 +1,18 @@
+{
+  "class": "RemoteEvent",
+  "dropped": 0,
+  "firstSeen": "17:37:27.177",
+  "incoming": 0,
+  "lastSeen": "17:38:36.791",
+  "name": "Event",
+  "outgoing": 70,
+  "path": "game:GetService(\"ReplicatedStorage\").Destruction.Event",
+  "storedCalls": 70,
+  "totalCalls": 70,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main"
+    }
+  ]
+}

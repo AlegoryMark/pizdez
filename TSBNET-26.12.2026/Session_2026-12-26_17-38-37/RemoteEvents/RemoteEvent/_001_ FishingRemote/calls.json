@@ -1,0 +1,2249 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1,
+      "method": "OnClientEvent",
+      "time": "17:37:27.170"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "316.6957092285156, 435.52752685546875, 180.56797790527344"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "590607663"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 4,
+      "method": "OnClientEvent",
+      "time": "17:37:27.440"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 13,
+      "method": "OnClientEvent",
+      "time": "17:37:28.124"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 27,
+      "method": "OnClientEvent",
+      "time": "17:37:29.024"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "706914329"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 163,
+      "method": "OnClientEvent",
+      "time": "17:37:31.591"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 222,
+      "method": "OnClientEvent",
+      "time": "17:37:32.974"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 236,
+      "method": "OnClientEvent",
+      "time": "17:37:33.357"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "398.8201904296875, 435.52752685546875, 179.01698303222656"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "776462487"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 239,
+      "method": "OnClientEvent",
+      "time": "17:37:33.424"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 241,
+      "method": "FireServer",
+      "time": "17:37:33.496"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 2,
+          "type": "Vector3",
+          "value": "333.952392578125, 435.52752685546875, 178.49484252929688"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "474128154"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 253,
+      "method": "FireServer",
+      "time": "17:37:33.909"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Justice_Coder\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"fish\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "474128154"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 258,
+      "method": "OnClientEvent",
+      "time": "17:37:34.023"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "999367159"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 282,
+      "method": "OnClientEvent",
+      "time": "17:37:34.956"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 306,
+      "method": "OnClientEvent",
+      "time": "17:37:36.140"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "318.0894775390625, 435.52752685546875, 171.33787536621094"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "1038667607"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 310,
+      "method": "OnClientEvent",
+      "time": "17:37:36.490"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "145093967"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 311,
+      "method": "OnClientEvent",
+      "time": "17:37:36.590"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 319,
+      "method": "OnClientEvent",
+      "time": "17:37:37.757"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "320.4088134765625, 435.52752685546875, 177.22433471679688"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "552750631"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 322,
+      "method": "OnClientEvent",
+      "time": "17:37:38.140"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 366,
+      "method": "FireServer",
+      "time": "17:37:40.728"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 390,
+      "method": "OnClientEvent",
+      "time": "17:37:41.623"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 409,
+      "method": "OnClientEvent",
+      "time": "17:37:42.323"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "197327668"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 552,
+      "method": "OnClientEvent",
+      "time": "17:37:45.590"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 602,
+      "method": "OnClientEvent",
+      "time": "17:37:46.873"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 2,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "123570122"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 604,
+      "method": "FireServer",
+      "time": "17:37:46.884"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "317.1097717285156, 435.52752685546875, 171.10397338867188"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "756798705"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 623,
+      "method": "OnClientEvent",
+      "time": "17:37:47.290"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 643,
+      "method": "FireServer",
+      "time": "17:37:48.082"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 2,
+          "type": "Vector3",
+          "value": "333.6749572753906, 435.52752685546875, 167.4991455078125"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "544881118"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 653,
+      "method": "FireServer",
+      "time": "17:37:48.491"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Justice_Coder\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"fish\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "544881118"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 660,
+      "method": "OnClientEvent",
+      "time": "17:37:48.606"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"fail\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 664,
+      "method": "OnClientEvent",
+      "time": "17:37:48.790"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"snap\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 676,
+      "method": "OnClientEvent",
+      "time": "17:37:49.506"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 678,
+      "method": "OnClientEvent",
+      "time": "17:37:49.690"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 736,
+      "method": "OnClientEvent",
+      "time": "17:37:52.773"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "382.3550720214844, 435.52752685546875, 171.50912475585938"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "1058053474"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Normal\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 745,
+      "method": "OnClientEvent",
+      "time": "17:37:53.189"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "1061439925"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 807,
+      "method": "OnClientEvent",
+      "time": "17:37:56.690"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 810,
+      "method": "FireServer",
+      "time": "17:37:57.479"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 828,
+      "method": "OnClientEvent",
+      "time": "17:37:58.205"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 895,
+      "method": "OnClientEvent",
+      "time": "17:37:59.706"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "318.18310546875, 435.52752685546875, 178.5459442138672"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "461455030"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 913,
+      "method": "OnClientEvent",
+      "time": "17:38:00.139"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 951,
+      "method": "OnClientEvent",
+      "time": "17:38:01.356"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "670602718"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 953,
+      "method": "OnClientEvent",
+      "time": "17:38:01.405"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 2,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "741399436"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 977,
+      "method": "FireServer",
+      "time": "17:38:02.209"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1012,
+      "method": "FireServer",
+      "time": "17:38:03.228"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1016,
+      "method": "OnClientEvent",
+      "time": "17:38:03.339"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 2,
+          "type": "Vector3",
+          "value": "333.7757873535156, 435.52752685546875, 171.4997100830078"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "379627828"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1022,
+      "method": "FireServer",
+      "time": "17:38:03.657"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "318.0404052734375, 435.52752685546875, 171.951416015625"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "103735427"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1026,
+      "method": "OnClientEvent",
+      "time": "17:38:03.739"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Justice_Coder\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"fish\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "379627828"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Diamond\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1028,
+      "method": "OnClientEvent",
+      "time": "17:38:03.773"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "139509832"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1051,
+      "method": "OnClientEvent",
+      "time": "17:38:05.324"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Matveika12366\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"stop\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1067,
+      "method": "OnClientEvent",
+      "time": "17:38:08.523"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1080,
+      "method": "OnClientEvent",
+      "time": "17:38:09.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1129,
+      "method": "OnClientEvent",
+      "time": "17:38:12.656"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "268898341"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1130,
+      "method": "OnClientEvent",
+      "time": "17:38:12.789"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1148,
+      "method": "FireServer",
+      "time": "17:38:13.992"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"ZASERTIVI\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"stop\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1242,
+      "method": "OnClientEvent",
+      "time": "17:38:16.291"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 2,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "121227707"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1302,
+      "method": "FireServer",
+      "time": "17:38:17.861"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1337,
+      "method": "FireServer",
+      "time": "17:38:19.040"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "87868679"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1346,
+      "method": "OnClientEvent",
+      "time": "17:38:19.422"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 2,
+          "type": "Vector3",
+          "value": "333.8006896972656, 435.52752685546875, 172.50228881835938"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "851477349"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Players\").Justice_Coder.PlayerScripts.newreplication.Main",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1347,
+      "method": "FireServer",
+      "time": "17:38:19.457"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"Justice_Coder\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"fish\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "851477349"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1354,
+      "method": "OnClientEvent",
+      "time": "17:38:19.572"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1364,
+      "method": "OnClientEvent",
+      "time": "17:38:20.772"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "318.33056640625, 435.52752685546875, 181.65634155273438"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "554422864"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Diamond\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1368,
+      "method": "OnClientEvent",
+      "time": "17:38:21.189"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1411,
+      "method": "FireServer",
+      "time": "17:38:25.494"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"hook\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1450,
+      "method": "OnClientEvent",
+      "time": "17:38:26.872"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 2,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 3,
+          "type": "number",
+          "value": "786898332"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.CharacterHandler.Client",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Outgoing",
+      "id": 1545,
+      "method": "FireServer",
+      "time": "17:38:29.582"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"neverGiveUp10050\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"windup\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1569,
+      "method": "OnClientEvent",
+      "time": "17:38:30.121"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"neverGiveUp10050\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"cast\""
+        },
+        {
+          "index": 3,
+          "type": "Vector3",
+          "value": "331.5462951660156, 435.52752685546875, 173.4939422607422"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "540122035"
+        },
+        {
+          "index": 5,
+          "type": "string",
+          "value": "\"Gold\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1592,
+      "method": "OnClientEvent",
+      "time": "17:38:30.521"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"enot3693\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"catch\""
+        },
+        {
+          "index": 3,
+          "type": "nil",
+          "value": "nil"
+        },
+        {
+          "index": 4,
+          "type": "number",
+          "value": "162140683"
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1802,
+      "method": "OnClientEvent",
+      "time": "17:38:36.171"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Player \"neverGiveUp10050\">"
+        },
+        {
+          "index": 2,
+          "type": "string",
+          "value": "\"stop\""
+        }
+      ],
+      "caller": {
+        "address": "0xee4afd717a245c2b",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 1813,
+      "method": "OnClientEvent",
+      "time": "17:38:36.755"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "FishingRemote",
+    "path": "game:GetService(\"ReplicatedStorage\").Fishing.FishingRemote"
+  }
+}

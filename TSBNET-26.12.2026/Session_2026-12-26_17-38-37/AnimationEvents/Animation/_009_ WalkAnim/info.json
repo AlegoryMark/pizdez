@@ -1,0 +1,22 @@
+{
+  "class": "Animation",
+  "dropped": 0,
+  "firstSeen": "17:37:29.524",
+  "incoming": 0,
+  "lastSeen": "17:38:36.989",
+  "name": "WalkAnim",
+  "outgoing": 0,
+  "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate.walk.WalkAnim",
+  "storedCalls": 111,
+  "totalCalls": 111,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate"
+    },
+    {
+      "name": "(animation event)",
+      "script": "(animation)"
+    }
+  ]
+}

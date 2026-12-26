@@ -1,0 +1,38 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"8064177049\""
+        },
+        {
+          "index": 2,
+          "type": "table",
+          "value": "{ [\"isInExperienceNameEnabled\"] = false }"
+        }
+      ],
+      "caller": {
+        "address": "0x0cb573c07831fe19",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "line": 0,
+        "name": "?",
+        "protos": "-",
+        "scriptPath": "(incoming)",
+        "source": "‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌",
+        "upvalues": "-"
+      },
+      "direction": "Incoming",
+      "id": 460,
+      "method": "OnClientEvent",
+      "time": "17:37:43.623"
+    }
+  ],
+  "subject": {
+    "class": "RemoteEvent",
+    "name": "SendPlayerProfileSettings",
+    "path": "game:GetService(\"RobloxReplicatedStorage\").SendPlayerProfileSettings"
+  }
+}

@@ -1,0 +1,285 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : BindableEvent "Event"
+ Path    : game.Event
+ Calls   : 31 total  |  31 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#003  [17:37:27.179]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#012  [17:37:27.828]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#022  [17:37:28.693]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#166  [17:37:31.693]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#210  [17:37:32.428]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#217  [17:37:32.711]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#248  [17:37:33.795]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#257  [17:37:34.011]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#316  [17:37:37.327]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#318  [17:37:37.661]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#320  [17:37:37.845]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#321  [17:37:38.060]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#325  [17:37:38.545]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#337  [17:37:39.331]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#350  [17:37:39.830]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#365  [17:37:40.479]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#387  [17:37:41.545]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#632  [17:37:47.476]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#663  [17:37:48.710]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#677  [17:37:49.675]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#679  [17:37:49.893]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#682  [17:37:50.141]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#694  [17:37:50.726]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#719  [17:37:52.009]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#740  [17:37:52.860]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1050  [17:38:05.117]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1057  [17:38:06.359]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1062  [17:38:07.060]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1075  [17:38:08.910]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1365  [17:38:20.959]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1686  [17:38:31.943]  OUTGOING   Fire              
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.PlayerModule.CameraModule.CameraInput
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------

@@ -1,0 +1,22 @@
+{
+  "class": "Animation",
+  "dropped": 0,
+  "firstSeen": "17:37:29.524",
+  "incoming": 0,
+  "lastSeen": "17:38:36.521",
+  "name": "Animation1",
+  "outgoing": 0,
+  "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate.idle.Animation1",
+  "storedCalls": 36,
+  "totalCalls": 36,
+  "uniqueCallers": [
+    {
+      "name": "pcall",
+      "script": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate"
+    },
+    {
+      "name": "(animation event)",
+      "script": "(animation)"
+    }
+  ]
+}

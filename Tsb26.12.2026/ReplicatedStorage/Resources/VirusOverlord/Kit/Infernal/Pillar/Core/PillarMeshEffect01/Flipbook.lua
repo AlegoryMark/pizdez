@@ -1,0 +1,6 @@
+-- ModuleScript: Flipbook
+-- Path: ReplicatedStorage/Resources/VirusOverlord/Kit/Infernal/Pillar/Core/PillarMeshEffect01/Flipbook
+
+-- Decompiled with Potassium's decompiler.
+
+return { "rbxassetid://110976461880105", "rbxassetid://122440647362422", "rbxassetid://137145045229203", "rbxassetid://87669492839511", "rbxassetid://120353023146098", "rbxassetid://74287330395001", "rbxassetid://79538054645225", "rbxassetid://111080542901630", "rbxassetid://100785927247135", "rbxassetid://131747464224750", "rbxassetid://87826103502057", "rbxassetid://72261319631570", "rbxassetid://103592237316661", "rbxassetid://89682245337171", "rbxassetid://95667040162623", "rbxassetid://75361406111590", "rbxassetid://88896819107948", "rbxassetid://113369179464324", "rbxassetid://114670269421116", "rbxassetid://111340780103339", "rbxassetid://131987084764094", "rbxassetid://132515635245868", "rbxassetid://88444261143261", "rbxassetid://108593655418810", "rbxassetid://110739525074323", "rbxassetid://108203387079430", "rbxassetid://83233631604842", "rbxassetid://118917621181596", "rbxassetid://139223592783693", "rbxassetid://109845162404483" };

@@ -1,0 +1,942 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : RemoteEvent "Replication"
+ Path    : game:GetService("ReplicatedStorage").Replication
+ Calls   : 104 total  |  0 outgoing  |  104 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#020  [17:37:28.625]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 96.2070312, 490.7547, 78.5273438, -0.578289151, 0, 0.81583184, 0, 1, 0, -0.81583184, 0, -0.578289151, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 0.5, ["CFrame"] = 96.2070312, 440.7547, 78.5273438, -0.578289151, 0, 0.81583184, 0, 1, 0, -0.81583184, 0, -0.578289151, ["Down"] = 0, 3, 0, ["Add"] = 0.85 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#165  [17:37:31.674]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#220  [17:37:32.876]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#244  [17:37:33.580]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#259  [17:37:34.040]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["NoLook"] = true, ["Hit"] = <Model "dias223341">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Right Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#268  [17:37:34.307]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = <Attachment "Attachment2">, ["Seed"] = 1191438632, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#273  [17:37:34.407]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "ParticleAttachment1">, ["Effect"] = "Hunter Grind" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#290  [17:37:35.440]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["start"] = 186.2607421875, 440.7548828125, 95.255859375, ["end"] = 0, -9, 0, ["Effect"] = "Ground Crater", ["Seed"] = 105020049 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#291  [17:37:35.457]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 186.260742, 490.754883, 95.2558594, 0.501598239, -0, -0.865100861, 0, 1, -0, 0.865100861, 0, 0.501598239, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 3.5, ["CFrame"] = 186.260742, 440.754883, 95.2558594, 0.501598239, -0, -0.865100861, 0, 1, -0, 0.865100861, 0, 0.501598239, ["Down"] = 0, -1, 0, ["Add"] = 1.5 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#297  [17:37:35.707]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = 109.80577850341797, 438.1021423339844, 98.46658325195312, ["Seed"] = 1371137189, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#298  [17:37:35.724]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["end"] = 0, -14, 0, ["start"] = 109.80577850341797, 438.1021423339844, 98.46658325195312, ["Effect"] = "Ground Crater", ["Seed"] = 1032381763, ["size"] = 2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#301  [17:37:35.840]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#309  [17:37:36.258]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0.624465942, -0.794708252, 1.22283936, -0.912475348, -0.404132485, 0.0637706518, 0.133499011, -0.441436291, -0.887306452, 0.386739939, -0.801131487, 0.456750274, ["NoLook"] = true, ["Hit"] = <Model "ShpeNdrok">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Left Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#312  [17:37:36.806]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["NoCrater"] = true, ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "neverGiveUp10050">, ["hit"] = <Model "ShpeNdrok">, ["Seed"] = 1373354501 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#317  [17:37:37.440]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#324  [17:37:38.325]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["NoLook"] = true, ["Hit"] = <Model "dias2244455">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Right Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#326  [17:37:38.608]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["FadeStart"] = 0.35, ["Bind"] = <Accessory "AfterimageListener">, ["Effect"] = "Flowing Water Afterimage", ["FadeTime"] = 0.7, ["Character"] = <Model "neverGiveUp10050"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#327  [17:37:38.624]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, 0.150000006, -4, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["Hit"] = <Model "ShpeNdrok">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "HumanoidRootPart"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#328  [17:37:38.625]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = <Attachment "Attachment2">, ["Seed"] = 59912554, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#331  [17:37:38.724]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "ParticleAttachment1">, ["Effect"] = "Hunter Grind" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#353  [17:37:40.007]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = 92.34736633300781, 436.8673095703125, 149.89300537109375, ["Seed"] = 1474708898, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#354  [17:37:40.008]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["end"] = 0, -14, 0, ["start"] = 92.34736633300781, 436.8673095703125, 149.89300537109375, ["Effect"] = "Ground Crater", ["Seed"] = 124478977, ["size"] = 2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#363  [17:37:40.274]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["NoCrater"] = true, ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "neverGiveUp10050">, ["hit"] = <Model "ShpeNdrok">, ["Seed"] = 672303397 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#371  [17:37:40.790]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#411  [17:37:42.373]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["start"] = 201.86328125, 437.0087890625, 155.015625, ["end"] = 0, -9, 0, ["Effect"] = "Ground Crater", ["Seed"] = 174366157 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#412  [17:37:42.375]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 201.863281, 487.008789, 155.015625, 0.993568301, 0.113227621, -0.00123014674, -0.00120748207, -0.000268816948, -0.999999225, -0.113227859, 0.993569076, -0.000130295753, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 3.5, ["CFrame"] = 201.863281, 437.008789, 155.015625, 0.993568301, 0.113227621, -0.00123014674, -0.00120748207, -0.000268816948, -0.999999225, -0.113227859, 0.993569076, -0.000130295753, ["Down"] = 0, -1, 0, ["Add"] = 1.5 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#432  [17:37:42.907]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrames"] = { ["Hitbox_LeftArm"] = 88.8640671, 438.946136, 163.871597, -0.0248785019, 0.701470733, 0.712264001, -0.40275684, 0.645069897, -0.649362624, -0.914968908, -0.303024292, 0.26647377, ["Right Leg"] = 89.9438782, 437.447937, 161.485855, 0.0896822214, -0.287134796, 0.95368278, 0.0640720949, 0.957221031, 0.282174915, -0.993907452, 0.0357983634, 0.10424304, ["Head"] = 89.064003, 440.844849, 161.926056, 0.531259537, -0.189011365, 0.82585597, 0.027209349, 0.978099525, 0.206351593, -0.846772075, -0.0871552378, 0.524767578, ["Hitbox_LeftLeg"] = 89.6805649, 436.54895, 162.634216, -0.521450281, -0.0660881922, 0.850718558, -0.0685296133, 0.997019112, 0.0354481563, -0.85052532, -0.0398149565, -0.524424911, ["Torso"] = 89.4393997, 439.396881, 161.930115, -0.184981823, -0.280853152, 0.941755414, -0.0137303472, 0.958938777, 0.283280671, -0.982645988, 0.0394711718, -0.181242466, ["Hitbox_RightArm"] = 87.995636, 440.035919, 161.289642, 0.0396677852, 0.618547797, -0.784745455, 0.614876866, -0.634170055, -0.468780696, -0.787625074, -0.463926136, -0.405487061, ["FakeHead"] = 89.064003, 440.844849, 161.926056, 0.531259537, -0.189011365, 0.82585597, 0.027209349, 0.978099525, 0.206351593, -0.846772075, -0.0871552378, 0.524767578, ["Hitbox_RightLeg"] = 90.1879272, 436.634308, 161.455429, 0.0896822214, -0.287134796, 0.95368278, 0.0640720949, 0.957221031, 0.282174915, -0.993907452, 0.0357983634, 0.10424304, ["Right Arm"] = 88.5213776, 439.496857, 160.895294, 0.0396677852, 0.618547797, -0.784745455, 0.614876866, -0.634170055, -0.468780696, -0.787625074, -0.463926136, -0.405487061, ["Left Arm"] = 89.4602966, 439.494446, 163.613983, -0.0248785019, 0.701470733, 0.712264001, -0.40275684, 0.645069897, -0.649362624, -0.914968908, -0.303024292, 0.26647377, ["Left Leg"] = 89.6243973, 437.396423, 162.600372, -0.521450281, -0.0660881922, 0.850718558, -0.0685296133, 0.997019112, 0.0354481563, -0.85052532, -0.0398149565, -0.524424911, ["HumanoidRootPart"] = 89.4393997, 439.510742, 161.930115, 0.554007769, 0, 0.832511604, 0, 1, 0, -0.832511604, 0, 0.554007769 }, ["Name"] = "dias2244455", ["Effect"] = "Afterimage", ["FadeTime"] = 0.4, ["FadeStart"] = 0.2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#436  [17:37:42.989]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#635  [17:37:47.735]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["char"] = <Model "Roma69664">, ["model"] = <Model "Eternal Flame Aura">, ["bind"] = <Accessory "AuraBind">, ["Effect"] = "Aura Bind" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#641  [17:37:48.025]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#665  [17:37:48.974]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#714  [17:37:51.824]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrames"] = { ["Hitbox_LeftArm"] = 54.3809166, 439.666809, 161.830902, -0.884621143, -0.274412394, 0.377019882, -0.445183456, 0.737602115, -0.507695735, -0.138772681, -0.616961181, -0.774662375, ["Right Leg"] = 52.0191345, 438.441498, 160.33992, -0.923884153, 0.0330572911, 0.381241828, 0.152766436, 0.945293248, 0.288241327, -0.35085687, 0.324542522, -0.878391504, ["Head"] = 52.4694176, 441.773132, 161.428528, -0.515108943, -0.0668497458, 0.854513884, 0.112876184, 0.98298049, 0.144942671, -0.849659801, 0.171115518, -0.498796344, ["Hitbox_LeftLeg"] = 52.9772034, 437.440582, 160.865753, -0.962738037, 0.0237099268, -0.269394517, -0.00235628057, 0.99537605, 0.0960256159, 0.270425618, 0.093082279, -0.958230495, ["Torso"] = 52.4644089, 440.334869, 161.023392, -0.993807793, 0.0384392291, 0.104255803, 0.0695907325, 0.946772873, 0.314290136, -0.0866254941, 0.319599122, -0.943585277, ["Hitbox_RightArm"] = 51.6068802, 440.969421, 162.438049, -0.435037374, -0.429549098, -0.791347444, 0.874000072, -0.412759066, -0.256426245, -0.216487944, -0.803192496, 0.554991007, ["FakeHead"] = 52.4694176, 441.773132, 161.428528, -0.515108943, -0.0668497458, 0.854513884, 0.112876184, 0.98298049, 0.144942671, -0.849659801, 0.171115518, -0.498796344, ["Hitbox_RightLeg"] = 51.9910164, 437.638, 160.064072, -0.923884153, 0.0330572911, 0.381241828, 0.152766436, 0.945293248, 0.288241327, -0.35085687, 0.324542522, -0.878391504, ["Right Arm"] = 51.2417488, 440.618591, 161.755341, -0.435037374, -0.429549098, -0.791347444, 0.874000072, -0.412759066, -0.256426245, -0.216487944, -0.803192496, 0.554991007, ["Left Arm"] = 54.1476402, 440.293793, 161.306519, -0.884621143, -0.274412394, 0.377019882, -0.445183456, 0.737602115, -0.507695735, -0.138772681, -0.616961181, -0.774662375, ["Left Leg"] = 52.997345, 438.286652, 160.94487, -0.962738037, 0.0237099268, -0.269394517, -0.00235628057, 0.99537605, 0.0960256159, 0.270425618, 0.093082279, -0.958230495, ["HumanoidRootPart"] = 52.4675789, 440.416779, 161.022568, -0.477043509, 0.0386970863, 0.87802732, 0.00966349617, 0.999200761, -0.0387872308, -0.878826499, -0.010018385, -0.477036238 }, ["Name"] = "dias223341", ["Effect"] = "Afterimage", ["FadeTime"] = 0.4, ["FadeStart"] = 0.2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#723  [17:37:52.190]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 214.897461, 489.510742, 158.058594, 0.925789237, -0, -0.378040165, 0, 1, -0, 0.378040165, 0, 0.925789237, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 0.5, ["CFrame"] = 214.897461, 439.510742, 158.058594, 0.925789237, -0, -0.378040165, 0, 1, -0, 0.378040165, 0, 0.925789237, ["Down"] = 0, 3, 0, ["Add"] = 0.85 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#762  [17:37:54.072]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#785  [17:37:55.390]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 212.706055, 489.510742, 156.90918, -0.225067139, 0, -0.974343181, 0, 1, 0, 0.974343181, 0, -0.225067139, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 0.5, ["CFrame"] = 212.706055, 439.510742, 156.90918, -0.225067139, 0, -0.974343181, 0, 1, 0, 0.974343181, 0, -0.225067139, ["Down"] = 0, 3, 0, ["Add"] = 0.85 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#792  [17:37:55.690]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#801  [17:37:56.239]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#803  [17:37:56.290]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0.624465942, -0.794708252, 1.22283936, -0.912475348, -0.404132485, 0.0637706518, 0.133499011, -0.441436291, -0.887306452, 0.386739939, -0.801131487, 0.456750274, ["NoLook"] = true, ["Hit"] = <Model "neverGiveUp10050">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Left Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#806  [17:37:56.606]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 43.443367, 490.50589, 159.521484, -0.187548161, 0, -0.982255459, 0, 1, 0, 0.982255459, 0, -0.187548161, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 0.5, ["CFrame"] = 43.443367, 440.50589, 159.521484, -0.187548161, 0, -0.982255459, 0, 1, 0, 0.982255459, 0, -0.187548161, ["Down"] = 0, 3, 0, ["Add"] = 0.85 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#808  [17:37:56.858]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["NoCrater"] = true, ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "ShpeNdrok">, ["hit"] = <Model "neverGiveUp10050">, ["Seed"] = 967461620 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#832  [17:37:58.340]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["FadeStart"] = 0.35, ["Bind"] = <Accessory "AfterimageListener">, ["Effect"] = "Flowing Water Afterimage", ["FadeTime"] = 0.7, ["Character"] = <Model "ShpeNdrok"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#834  [17:37:58.356]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, 0.150000006, -4, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["Hit"] = <Model "neverGiveUp10050">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "HumanoidRootPart"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#859  [17:37:58.972]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrame"] = 42.6796875, 441.372528, 155.964844, -0.719487548, 0, -0.694505453, 0, 1, 0, 0.694505453, 0, -0.719487548, ["Origin"] = 43.1631813, 440.505737, 162.309692, 0.999949872, -0, -0.0100132292, 0, 1, -0, 0.0100132292, 0, 0.999949872, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#860  [17:37:59.006]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "kto_to20154">, ["hit"] = <Model "dias223341">, ["Seed"] = 1975675894 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#906  [17:37:59.990]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["NoCrater"] = true, ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "ShpeNdrok">, ["hit"] = <Model "neverGiveUp10050">, ["Seed"] = 273918990 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#917  [17:38:00.173]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#931  [17:38:00.556]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#933  [17:38:00.623]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrame"] = 47.7148361, 439.31012, 132.480576, 0.641960323, -0, -0.766737878, 0, 1, -0, 0.766737878, 0, 0.641960323, ["Origin"] = 49.4399796, 439.274353, 134.366699, 0.979738533, -0.000396665884, -0.200280443, 0.000118635886, 0.999998987, -0.00140020333, 0.2002808, 0.00134807278, 0.979737639, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#965  [17:38:01.789]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1011  [17:38:03.222]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrames"] = { ["Hitbox_LeftArm"] = 47.0177269, 439.137939, 130.250122, 0.871321917, 0.485484272, -0.0714360401, -0.409994811, 0.64025259, -0.649600506, -0.26963374, 0.595299602, 0.756912172, ["Right Leg"] = 49.6069641, 437.628601, 130.6409, 0.979936302, -0.113313824, 0.163965791, 0.0630386174, 0.956640244, 0.284368664, -0.189079165, -0.268327028, 0.944589674, ["Head"] = 48.9441261, 441.02475, 129.911392, 0.960760951, 0.0337818898, -0.27531296, 0.0264748782, 0.976855993, 0.212253258, 0.276111424, -0.211213514, 0.937630713, ["Hitbox_LeftLeg"] = 48.4332085, 436.731384, 130.700012, 0.67291677, 0.0188859608, 0.739477217, -0.0664919168, 0.997171521, 0.0350396112, -0.73672384, -0.0727479905, 0.672269225, ["Torso"] = 49.0419922, 439.577393, 130.276367, 0.893003941, -0.114799827, 0.435160965, -0.0147527419, 0.958932519, 0.283250511, -0.449807078, -0.259363651, 0.854636848, ["Hitbox_RightArm"] = 49.2532654, 440.214539, 128.712997, 0.765586197, 0.619159758, 0.174696997, 0.618001163, -0.632354617, -0.467121273, -0.178752229, 0.465584546, -0.866763353, ["FakeHead"] = 48.9441261, 441.02475, 129.911392, 0.960760951, 0.0337818898, -0.27531296, 0.0264748782, 0.976855993, 0.212253258, 0.276111424, -0.211213514, 0.937630713, ["Hitbox_RightLeg"] = 49.7032547, 436.81546, 130.868973, 0.979936302, -0.113313824, 0.163965791, 0.0630386174, 0.956640244, 0.284368664, -0.189079165, -0.268327028, 0.944589674, ["Right Arm"] = 49.7795372, 439.677002, 129.108734, 0.765586197, 0.619159758, 0.174696997, 0.618001163, -0.632354617, -0.467121273, -0.178752229, 0.465584546, -0.866763353, ["Left Arm"] = 47.4303932, 439.682159, 130.756119, 0.871321917, 0.485484272, -0.0714360401, -0.409994811, 0.64025259, -0.649600506, -0.26963374, 0.595299602, 0.756912172, ["Left Leg"] = 48.4492722, 437.578979, 130.638214, 0.67291677, 0.0188859608, 0.739477217, -0.0664919168, 0.997171521, 0.0350396112, -0.73672384, -0.0727479905, 0.672269225, ["HumanoidRootPart"] = 49.0419922, 439.691254, 130.276367, 0.952249348, -0, -0.305321395, 0, 1, -0, 0.305321395, 0, 0.952249348 }, ["Name"] = "dias2244455", ["Effect"] = "Afterimage", ["FadeTime"] = 0.4, ["FadeStart"] = 0.2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1059  [17:38:06.690]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Origin"] = 230.752945, 489.510773, 232.478516, -0.0720230341, 0, -0.997402966, 0, 1, 0, 0.997402966, 0, -0.0720230341, ["Time"] = 0.25, ["Effect"] = "Backhand", ["Size"] = 0.5, ["CFrame"] = 230.752945, 439.510773, 232.478516, -0.0720230341, 0, -0.997402966, 0, 1, 0, 0.997402966, 0, -0.0720230341, ["Down"] = 0, 3, 0, ["Add"] = 0.85 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1060  [17:38:06.890]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1068  [17:38:08.523]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1070  [17:38:08.623]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Time"] = 0.2, ["Effect"] = "Backhand", ["Forward"] = 4, ["Look"] = <Part "HumanoidRootPart">, ["Size"] = 3.5, ["Add"] = 4 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1071  [17:38:08.623]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 9, ["Time"] = 0.3, ["Effect"] = "Backhand", ["Forward"] = 4, ["Look"] = <Part "HumanoidRootPart">, ["Size"] = 7, ["Add"] = 8 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1072  [17:38:08.625]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Part"] = <Part "HumanoidRootPart">, ["Effect"] = "Debris Line" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1073  [17:38:08.639]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Time"] = 2, ["hit"] = <Model "dias2244455">, ["root"] = <Part "HumanoidRootPart">, ["Seed"] = 1027415338, ["Effect"] = "Wall Collision", ["caller"] = <Model "kto_to20154"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1090  [17:38:10.290]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1107  [17:38:11.438]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1111  [17:38:11.572]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Character"] = <Model "Matveika12366">, ["Bind"] = <Accessory "BarrageBind">, ["Effect"] = "Punch Barrage" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1121  [17:38:12.173]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1122  [17:38:12.174]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1136  [17:38:13.373]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1172  [17:38:14.572]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 4, ["Forward"] = 4, ["Time"] = 0.4, ["Effect"] = "Backhand", ["Origin"] = 105.321289, 440.754883, 7.66308594, -0.916679502, 0, 0.399623156, 0, 1, 0, -0.399623156, 0, -0.916679502, ["CFrame"] = 102.204117, 447.754883, 10.2274656, -0.523923039, 0, -0.85176599, 0, 1, 0, 0.85176599, 0, -0.523923039, ["Size"] = 1.5, ["Add"] = 1.5 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1173  [17:38:14.572]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Uppercut"] = <Part "Uppercut_Start">, ["Root"] = <Part "HumanoidRootPart">, ["Effect"] = "Air Trail", ["Hit"] = <Model "dias2244455"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1174  [17:38:14.573]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 7, ["Forward"] = 4, ["Time"] = 0.2, ["Effect"] = "Backhand", ["Origin"] = 105.321289, 440.754883, 7.66308594, -0.916679502, 0, 0.399623156, 0, 1, 0, -0.399623156, 0, -0.916679502, ["CFrame"] = 102.204117, 447.754883, 10.2274656, -0.523923039, 0, -0.85176599, 0, 1, 0, 0.85176599, 0, -0.523923039, ["Size"] = 4, ["Add"] = 4 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1175  [17:38:14.574]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Root"] = <Part "HumanoidRootPart">, ["Effect"] = "Sky Hole" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1176  [17:38:14.574]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["camshake"] = { "kto_to20154", "dias2244455" }, ["Time"] = 1, ["stronger"] = { ["minus"] = 1, ["sound"] = "rbxassetid://12518569150", ["volume"] = 3 }, ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["justdown"] = true, ["AccurateCheck"] = true, ["NoUpSmoke"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1190  [17:38:14.871]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Forward"] = 4, ["Time"] = 0.4, ["Effect"] = "Backhand", ["Origin"] = 102.204117, 440.754883, 10.2274656, -0.523923039, 0, -0.85176599, 0, 1, 0, 0.85176599, 0, -0.523923039, ["CFrame"] = -1.675583, 570.594727, 95.9353943, -0.0326527357, -0.808098912, -0.588141084, -0.995300055, 0.0799677372, -0.0546171069, 0.091168344, 0.583593428, -0.806912065, ["Size"] = 1, ["Add"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1203  [17:38:15.206]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Forward"] = 4, ["Time"] = 0.4, ["Effect"] = "Backhand", ["Origin"] = -1.675583, 570.594727, 95.9353943, -0.0326527357, -0.808098912, -0.588141084, -0.995300055, 0.0799677372, -0.0546171069, 0.091168344, 0.583593428, -0.806912065, ["CFrame"] = -129.829742, 735.940125, 196.305634, -0.253407001, -0.817591727, -0.517038524, -0.892212927, 0.404078722, -0.201684192, 0.37381956, 0.410200298, -0.831862211, ["Size"] = 1, ["Add"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1213  [17:38:15.489]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Initial"] = 3, ["Forward"] = 4, ["Time"] = 0.4, ["Effect"] = "Backhand", ["Origin"] = -129.829742, 735.940125, 196.305634, -0.253407001, -0.817591727, -0.517038524, -0.892212927, 0.404078722, -0.201684192, 0.37381956, 0.410200298, -0.831862211, ["CFrame"] = -251.129715, 874.045593, 291.447296, 0.811933994, -0.545123756, -0.208814144, -0.566453516, -0.822175384, -0.056201864, -0.141044825, 0.163915709, -0.976339459, ["Size"] = 1, ["Add"] = 1 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1289  [17:38:17.456]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1319  [17:38:18.289]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1334  [17:38:18.856]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1345  [17:38:19.356]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["NoLook"] = true, ["Hit"] = <Model "ShpeNdrok">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Right Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1358  [17:38:19.639]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = <Attachment "Attachment2">, ["Seed"] = 243801827, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1360  [17:38:19.755]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "ParticleAttachment1">, ["Effect"] = "Hunter Grind" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1366  [17:38:21.056]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = 210.1879425048828, 436.9455261230469, 206.25271606445312, ["Seed"] = 883354814, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1367  [17:38:21.072]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["end"] = 0, -14, 0, ["start"] = 210.1879425048828, 436.9455261230469, 206.25271606445312, ["Effect"] = "Ground Crater", ["Seed"] = 1876229601, ["size"] = 2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1370  [17:38:21.305]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1374  [17:38:22.888]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "GraspEffects">, ["Effect"] = "Ground Stomp" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1375  [17:38:22.956]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1376  [17:38:23.022]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Char"] = <Model "ZASERTIVI">, ["Mod"] = "HunterVariant", ["Event"] = "FirstEvent", ["Effect"] = "JustMod" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1377  [17:38:23.023]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Flowing Water Afterimage", ["SecondFadeTime"] = 0.125, ["fadeondestroy"] = true, ["useaura"] = true, ["Character"] = <Model "ZASERTIVI">, ["Bind"] = <Accessory "AfterimageListener">, ["newanim"] = 76676838298555, ["followoffset"] = true, ["FadeTime"] = 0.065, ["Delay"] = <Model "ZASERTIVI">, ["FadeStart"] = 2.65 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1378  [17:38:23.024]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["char"] = <Model "ZASERTIVI">, ["item"] = <Accessory "AfterimageListener">, ["Effect"] = "bruhhaveto" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1379  [17:38:23.155]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["char"] = <Model "ZASERTIVI">, ["Direction"] = Enum.EasingDirection.Out, ["bind"] = <Accessory "Accessory">, ["Effect"] = "chartransparencytween", ["Time"] = 0.1, ["Style"] = Enum.EasingStyle.Quad }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1382  [17:38:23.289]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0.624465942, -0.794708252, 1.22283936, -0.912475348, -0.404132485, 0.0637706518, 0.133499011, -0.441436291, -0.887306452, 0.386739939, -0.801131487, 0.456750274, ["NoLook"] = true, ["Hit"] = <Model "ShpeNdrok">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Left Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1385  [17:38:23.395]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["nosmoke"] = true, ["Seed"] = 1789807039, ["amount"] = 3, ["start"] = 208.5352783203125, 436.79644775390625, 212.61669921875, ["size"] = 0.5, ["end"] = 0, -14, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1401  [17:38:23.773]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["nosmoke"] = true, ["Seed"] = 1413831194, ["amount"] = 6, ["start"] = 211.77015686035156, 437.1693420410156, 215.71376037597656, ["size"] = 1, ["end"] = 0, -14, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1402  [17:38:23.775]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1403  [17:38:24.341]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Seed"] = 1695314281, ["end"] = 0, -14, 0, ["start"] = 215.3712921142578, 437.9262390136719, 215.8556671142578, ["Effect"] = "Ground Crater", ["size"] = 2, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1406  [17:38:24.488]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["char"] = <Model "ZASERTIVI">, ["data"] = { { ["collide"] = true, ["collgroup"] = "playercol", ["part"] = <Part "Head"> }, { ["collide"] = true, ["collgroup"] = "playercol", ["part"] = <Part "Torso"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Left Arm"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Right Arm"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Left Leg"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Right Leg"> }, { ["collide"] = false, ["collgroup"] = "nocol", ["part"] = <Part "HumanoidRootPart"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Hitbox_RightArm"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Hitbox_LeftArm"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Hitbox_LeftLeg"> }, { ["collide"] = false, ["collgroup"] = "playercol", ["part"] = <Part "Hitbox_RightLeg"> }, { ["collide"] = false, ["collgroup"] = "nocol", ["part"] = <Part "FakeHead"> } }, ["Effect"] = "replicatecollisions" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1410  [17:38:25.305]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1478  [17:38:27.706]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Offset"] = 0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, ["NoLook"] = true, ["Hit"] = <Model "Matveika12366">, ["Anchor"] = <Accessory "RootAnchor">, ["Effect"] = "Smooth Grab", ["From"] = <Part "Right Arm"> }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1487  [17:38:27.988]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = <Attachment "Attachment2">, ["Seed"] = 1911226957, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1490  [17:38:28.104]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Attachment"] = <Attachment "ParticleAttachment1">, ["Effect"] = "Hunter Grind" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1535  [17:38:29.239]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Part"] = <Part "HumanoidRootPart">, ["Effect"] = "Debris Line" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1536  [17:38:29.241]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrames"] = { ["Hitbox_LeftArm"] = 98.5680771, 440.1409, 16.9851265, -0.16548264, -0.706507385, -0.68808639, -0.428790867, 0.679851294, -0.594929099, 0.888118267, 0.196594775, -0.415447474, ["Right Leg"] = 97.0118713, 438.71875, 19.1591702, -0.320592165, 0.302904069, -0.897479653, 0.0848063231, 0.952864408, 0.291302711, 0.943413258, 0.0172774196, -0.331169128, ["Head"] = 98.0210876, 442.096161, 18.8858662, -0.760249972, 0.169794291, -0.627048671, 0.0539298207, 0.978402615, 0.199549168, 0.647388399, 0.117890619, -0.752987504, ["Hitbox_LeftLeg"] = 97.5241776, 437.794128, 18.120491, 0.304763258, 0.0709723681, -0.949780107, -0.057871595, 0.99675703, 0.0559130162, 0.950668335, 0.0379250571, 0.307882249, ["Torso"] = 97.6384354, 440.652405, 18.814703, -0.052436471, 0.297747016, -0.953203619, 0.00355249643, 0.95456636, 0.297977269, 0.998617947, 0.0122386366, -0.0511119366, ["Hitbox_RightArm"] = 98.9588165, 441.288666, 19.7306843, -0.221464872, -0.742107809, 0.632636845, 0.71622318, -0.564055204, -0.410933256, 0.661798894, 0.362101912, 0.656433165, ["FakeHead"] = 98.0210876, 442.096161, 18.8858662, -0.760249972, 0.169794291, -0.627048671, 0.0539298207, 0.978402615, 0.199549168, 0.647388399, 0.117890619, -0.752987504, ["Hitbox_RightLeg"] = 96.7543945, 437.908813, 19.144453, -0.320592165, 0.302904069, -0.897479653, 0.0848063231, 0.952864408, 0.291302711, 0.943413258, 0.0172774196, -0.331169128, ["Right Arm"] = 98.3280182, 440.809235, 20.0384655, -0.221464872, -0.742107809, 0.632636845, 0.71622318, -0.564055204, -0.410933256, 0.661798894, 0.362101912, 0.656433165, ["Left Arm"] = 97.9675674, 440.718811, 17.1522102, -0.16548264, -0.706507385, -0.68808639, -0.428790867, 0.679851294, -0.594929099, 0.888118267, 0.196594775, -0.415447474, ["Left Leg"] = 97.5844803, 438.641388, 18.1527061, 0.304763258, 0.0709723681, -0.949780107, -0.057871595, 0.99675703, 0.0559130162, 0.950668335, 0.0379250571, 0.307882249, ["HumanoidRootPart"] = 97.6384354, 440.754883, 18.814703, -0.783893943, 0, -0.62089479, 0, 1, 0, 0.62089479, 0, -0.783893943 }, ["Name"] = "dias223341", ["Effect"] = "Afterimage", ["FadeTime"] = 0.4, ["FadeStart"] = 0.2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1541  [17:38:29.388]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Ground Crater", ["start"] = 281.558349609375, 436.6415100097656, 28.233720779418945, ["Seed"] = 119882807, ["end"] = 0, -7, 0, ["nosound"] = true }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1542  [17:38:29.404]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["end"] = 0, -14, 0, ["start"] = 281.558349609375, 436.6415100097656, 28.233720779418945, ["Effect"] = "Ground Crater", ["Seed"] = 1847944412, ["size"] = 2 }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1654  [17:38:31.455]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1746  [17:38:33.556]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Look"] = <Part "HumanoidRootPart">, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1803  [17:38:36.304]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["CFrame"] = 126.409065, 440.754913, -26.6248283, -0.898518324, 0, -0.438936025, 0, 1, 0, 0.438936025, 0, -0.898518324, ["Origin"] = 130.946487, 440.754852, -30.3109245, -0.736547828, 0, 0.676385522, 0, 1, 0, -0.676385522, 0, -0.736547828, ["Effect"] = "Backhand" }, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1804  [17:38:36.321]  INCOMING   OnClientEvent     
+  Function Address : 0xb0838c603aff7c74
+  Name             : ?
+  Script Path      : (incoming)
+  Source           : ‌​​‌‍⁠​‍⁠‌⁠‌‌​​‌
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : -  |  Protos : -
+  Args             : { { ["Effect"] = "Wall Collision", ["root"] = <Part "HumanoidRootPart">, ["caller"] = <Model "kto_to20154">, ["hit"] = <Model "dias2244455">, ["Seed"] = 662241005 }, ["n"] = 1 }
+  --------------------------------------------------------

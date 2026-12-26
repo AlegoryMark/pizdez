@@ -1,0 +1,2661 @@
+{
+  "calls": [
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.03779999678954482,
+      "id": 52,
+      "method": "Stop",
+      "time": "17:37:29.524"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 62,
+      "method": "LoadAnimation",
+      "time": "17:37:29.674"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.08269998943433166,
+      "id": 63,
+      "method": "Play",
+      "time": "17:37:29.674"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 64,
+      "method": "KeyframeReached",
+      "time": "17:37:29.675"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 71,
+      "method": "KeyframeReached",
+      "time": "17:37:29.775"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 78,
+      "method": "KeyframeReached",
+      "time": "17:37:29.992"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 81,
+      "method": "KeyframeReached",
+      "time": "17:37:30.074"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 84,
+      "method": "KeyframeReached",
+      "time": "17:37:30.175"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 92,
+      "method": "KeyframeReached",
+      "time": "17:37:30.375"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 96,
+      "method": "KeyframeReached",
+      "time": "17:37:30.474"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 100,
+      "method": "KeyframeReached",
+      "time": "17:37:30.557"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 106,
+      "method": "KeyframeReached",
+      "time": "17:37:30.758"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 110,
+      "method": "Stopped",
+      "time": "17:37:30.857"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.05300001066643745,
+      "id": 111,
+      "method": "Stop",
+      "time": "17:37:30.857"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 116,
+      "method": "LoadAnimation",
+      "time": "17:37:30.873"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07950000872369856,
+      "id": 117,
+      "method": "Play",
+      "time": "17:37:30.873"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 118,
+      "method": "Stopped",
+      "time": "17:37:30.873"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.03949999518226832,
+      "id": 119,
+      "method": "Stop",
+      "time": "17:37:30.873"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 125,
+      "method": "LoadAnimation",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07949999417178333,
+      "id": 126,
+      "method": "Play",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 127,
+      "method": "Stopped",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.037900012102909386,
+      "id": 128,
+      "method": "Stop",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 133,
+      "method": "LoadAnimation",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.056899996707215905,
+      "id": 134,
+      "method": "Play",
+      "time": "17:37:30.908"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 135,
+      "method": "KeyframeReached",
+      "time": "17:37:30.909"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 139,
+      "method": "KeyframeReached",
+      "time": "17:37:30.992"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 145,
+      "method": "KeyframeReached",
+      "time": "17:37:31.191"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 149,
+      "method": "KeyframeReached",
+      "time": "17:37:31.292"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 151,
+      "method": "KeyframeReached",
+      "time": "17:37:31.391"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 159,
+      "method": "Stopped",
+      "time": "17:37:31.558"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.055899989092722535,
+      "id": 160,
+      "method": "Stop",
+      "time": "17:37:31.557"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 195,
+      "method": "LoadAnimation",
+      "time": "17:37:32.274"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.08179999713320285,
+      "id": 196,
+      "method": "Play",
+      "time": "17:37:32.274"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 197,
+      "method": "KeyframeReached",
+      "time": "17:37:32.275"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 206,
+      "method": "Stopped",
+      "time": "17:37:32.392"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.061400001868605614,
+      "id": 207,
+      "method": "Stop",
+      "time": "17:37:32.392"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 611,
+      "method": "LoadAnimation",
+      "time": "17:37:46.923"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.08529999468009919,
+      "id": 612,
+      "method": "Play",
+      "time": "17:37:46.923"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 613,
+      "method": "KeyframeReached",
+      "time": "17:37:46.924"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 625,
+      "method": "Stopped",
+      "time": "17:37:47.306"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07249999907799065,
+      "id": 626,
+      "method": "Stop",
+      "time": "17:37:47.306"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 984,
+      "method": "LoadAnimation",
+      "time": "17:38:02.274"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07759999425616115,
+      "id": 985,
+      "method": "Play",
+      "time": "17:38:02.274"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 986,
+      "method": "KeyframeReached",
+      "time": "17:38:02.275"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 996,
+      "method": "Stopped",
+      "time": "17:38:02.640"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07389999518636614,
+      "id": 997,
+      "method": "Stop",
+      "time": "17:38:02.640"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1309,
+      "method": "LoadAnimation",
+      "time": "17:38:17.922"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.06669999856967479,
+      "id": 1310,
+      "method": "Play",
+      "time": "17:38:17.922"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1311,
+      "method": "KeyframeReached",
+      "time": "17:38:17.922"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1320,
+      "method": "Stopped",
+      "time": "17:38:18.290"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.046200002543628216,
+      "id": 1321,
+      "method": "Stop",
+      "time": "17:38:18.290"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1551,
+      "method": "LoadAnimation",
+      "time": "17:38:29.639"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07680000271648169,
+      "id": 1552,
+      "method": "Play",
+      "time": "17:38:29.639"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1553,
+      "method": "KeyframeReached",
+      "time": "17:38:29.639"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1563,
+      "method": "Stopped",
+      "time": "17:38:30.006"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0653000024612993,
+      "id": 1564,
+      "method": "Stop",
+      "time": "17:38:30.006"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1575,
+      "method": "LoadAnimation",
+      "time": "17:38:30.238"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0850000069476664,
+      "id": 1576,
+      "method": "Play",
+      "time": "17:38:30.238"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1577,
+      "method": "KeyframeReached",
+      "time": "17:38:30.238"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1582,
+      "method": "KeyframeReached",
+      "time": "17:38:30.406"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1587,
+      "method": "Stopped",
+      "time": "17:38:30.423"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0475000124424696,
+      "id": 1588,
+      "method": "Stop",
+      "time": "17:38:30.423"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1611,
+      "method": "LoadAnimation",
+      "time": "17:38:30.939"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07949999417178333,
+      "id": 1612,
+      "method": "Play",
+      "time": "17:38:30.939"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1613,
+      "method": "Stopped",
+      "time": "17:38:30.939"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.039000005926936865,
+      "id": 1614,
+      "method": "Stop",
+      "time": "17:38:30.939"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1621,
+      "method": "LoadAnimation",
+      "time": "17:38:30.989"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07900000491645187,
+      "id": 1622,
+      "method": "Play",
+      "time": "17:38:30.989"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1623,
+      "method": "Stopped",
+      "time": "17:38:30.989"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.03859998832922429,
+      "id": 1624,
+      "method": "Stop",
+      "time": "17:38:30.989"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1629,
+      "method": "LoadAnimation",
+      "time": "17:38:30.989"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.05509999755304307,
+      "id": 1630,
+      "method": "Play",
+      "time": "17:38:30.990"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1631,
+      "method": "KeyframeReached",
+      "time": "17:38:30.990"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1637,
+      "method": "Stopped",
+      "time": "17:38:31.090"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.04939999780617654,
+      "id": 1638,
+      "method": "Stop",
+      "time": "17:38:31.090"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1658,
+      "method": "LoadAnimation",
+      "time": "17:38:31.523"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07860000187065452,
+      "id": 1659,
+      "method": "Play",
+      "time": "17:38:31.523"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1660,
+      "method": "Stopped",
+      "time": "17:38:31.523"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0374000082956627,
+      "id": 1661,
+      "method": "Stop",
+      "time": "17:38:31.523"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1666,
+      "method": "LoadAnimation",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0864000030560419,
+      "id": 1667,
+      "method": "Play",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1668,
+      "method": "Stopped",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.3"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.039399994420818985,
+      "id": 1669,
+      "method": "Stop",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1674,
+      "method": "LoadAnimation",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.05750000127591193,
+      "id": 1675,
+      "method": "Play",
+      "time": "17:38:31.556"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1676,
+      "method": "KeyframeReached",
+      "time": "17:38:31.557"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1680,
+      "method": "KeyframeReached",
+      "time": "17:38:31.690"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1688,
+      "method": "KeyframeReached",
+      "time": "17:38:32.021"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1691,
+      "method": "KeyframeReached",
+      "time": "17:38:32.172"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1694,
+      "method": "KeyframeReached",
+      "time": "17:38:32.323"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1699,
+      "method": "KeyframeReached",
+      "time": "17:38:32.672"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1707,
+      "method": "KeyframeReached",
+      "time": "17:38:32.823"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1710,
+      "method": "KeyframeReached",
+      "time": "17:38:32.971"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1732,
+      "method": "KeyframeReached",
+      "time": "17:38:33.289"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1735,
+      "method": "KeyframeReached",
+      "time": "17:38:33.422"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1742,
+      "method": "Stopped",
+      "time": "17:38:33.505"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.06980000762268901,
+      "id": 1743,
+      "method": "Stop",
+      "time": "17:38:33.505"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1765,
+      "method": "LoadAnimation",
+      "time": "17:38:34.271"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.08610000077169389,
+      "id": 1766,
+      "method": "Play",
+      "time": "17:38:34.271"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1767,
+      "method": "KeyframeReached",
+      "time": "17:38:34.272"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1771,
+      "method": "KeyframeReached",
+      "time": "17:38:34.407"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1778,
+      "method": "KeyframeReached",
+      "time": "17:38:34.721"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1782,
+      "method": "KeyframeReached",
+      "time": "17:38:34.871"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1785,
+      "method": "KeyframeReached",
+      "time": "17:38:35.021"
+    },
+    {
+      "args": [],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1788,
+      "method": "Stopped",
+      "time": "17:38:35.106"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.0892000098247081,
+      "id": 1789,
+      "method": "Stop",
+      "time": "17:38:35.105"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "Instance",
+          "value": "<Animation \"WalkAnim\">"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "id": 1808,
+      "method": "LoadAnimation",
+      "time": "17:38:36.522"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "number",
+          "value": "0.1"
+        }
+      ],
+      "caller": {
+        "address": "0x0681fd6071872a07",
+        "closureType": "Luau closure",
+        "constants": "-",
+        "constantsResolved": true,
+        "line": -1,
+        "name": "pcall",
+        "protos": "-",
+        "scriptPath": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate",
+        "source": "[C]",
+        "upvalues": 0
+      },
+      "direction": "Animation",
+      "duration_ms": 0.07470000127796084,
+      "id": 1809,
+      "method": "Play",
+      "time": "17:38:36.522"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"d\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1810,
+      "method": "KeyframeReached",
+      "time": "17:38:36.523"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1811,
+      "method": "KeyframeReached",
+      "time": "17:38:36.672"
+    },
+    {
+      "args": [
+        {
+          "index": 1,
+          "type": "string",
+          "value": "\"walkfootstep\""
+        }
+      ],
+      "caller": {
+        "address": "?",
+        "closureType": "?",
+        "constants": "-",
+        "line": 0,
+        "name": "(animation event)",
+        "protos": "-",
+        "scriptPath": "(animation)",
+        "source": "?",
+        "upvalues": "-"
+      },
+      "direction": "Animation",
+      "id": 1817,
+      "method": "KeyframeReached",
+      "time": "17:38:36.989"
+    }
+  ],
+  "subject": {
+    "class": "Animation",
+    "name": "WalkAnim",
+    "path": "game:GetService(\"Workspace\").Live.Justice_Coder.Animate.walk.WalkAnim"
+  }
+}

@@ -1,0 +1,3516 @@
+======================================================
+ NUCLIDE :: NetAnalyzer - Call Log
+ Subject : Animation "Animation"
+ Path    : game.Animation
+ Calls   : 390 total  |  0 outgoing  |  0 incoming
+ Session : 2026-12-26 17:37:26
+======================================================
+#007  [17:37:27.658]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#008  [17:37:27.658]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#009  [17:37:27.658]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#016  [17:37:28.291]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#017  [17:37:28.293]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#018  [17:37:28.293]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#032  [17:37:29.108]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#033  [17:37:29.108]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#034  [17:37:29.108]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#039  [17:37:29.243]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#040  [17:37:29.243]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#041  [17:37:29.243]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#049  [17:37:29.494]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#050  [17:37:29.494]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#051  [17:37:29.494]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#066  [17:37:29.693]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#067  [17:37:29.693]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#068  [17:37:29.693]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#154  [17:37:31.460]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#155  [17:37:31.460]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#156  [17:37:31.460]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#171  [17:37:31.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#172  [17:37:31.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#173  [17:37:31.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#174  [17:37:31.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#175  [17:37:31.874]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#176  [17:37:31.874]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#177  [17:37:31.874]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#178  [17:37:31.875]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#179  [17:37:31.875]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#181  [17:37:31.974]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#186  [17:37:32.206]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#187  [17:37:32.206]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#188  [17:37:32.207]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#190  [17:37:32.240]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#192  [17:37:32.259]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#198  [17:37:32.276]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#200  [17:37:32.292]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#201  [17:37:32.309]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#203  [17:37:32.391]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#205  [17:37:32.391]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#212  [17:37:32.540]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#213  [17:37:32.540]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#225  [17:37:33.140]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#226  [17:37:33.140]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#227  [17:37:33.141]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#228  [17:37:33.141]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#230  [17:37:33.144]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.08, ["n"] = 1 }
+  --------------------------------------------------------
+
+#242  [17:37:33.496]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#243  [17:37:33.519]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#254  [17:37:33.911]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#329  [17:37:38.645]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#330  [17:37:38.645]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#332  [17:37:39.208]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#333  [17:37:39.209]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#335  [17:37:39.324]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#336  [17:37:39.325]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#338  [17:37:39.457]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#339  [17:37:39.458]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#340  [17:37:39.608]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#341  [17:37:39.608]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#348  [17:37:39.775]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#349  [17:37:39.775]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#351  [17:37:39.925]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#352  [17:37:39.926]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#355  [17:37:40.245]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.LocalScript
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#357  [17:37:40.245]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.LocalScript
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#360  [17:37:40.245]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerGui.Emotes.LocalScript
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#367  [17:37:40.730]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#368  [17:37:40.747]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#369  [17:37:40.747]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#370  [17:37:40.747]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#372  [17:37:40.857]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#373  [17:37:40.857]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#374  [17:37:40.858]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#378  [17:37:41.201]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#384  [17:37:41.390]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#389  [17:37:41.591]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#394  [17:37:41.756]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#398  [17:37:41.906]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#419  [17:37:42.573]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#424  [17:37:42.694]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, 1, 0.2124999999999999, ["n"] = 3 }
+  --------------------------------------------------------
+
+#425  [17:37:42.713]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#447  [17:37:43.246]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#448  [17:37:43.246]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#453  [17:37:43.312]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#454  [17:37:43.312]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#474  [17:37:43.875]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#477  [17:37:43.914]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#486  [17:37:44.123]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#501  [17:37:44.456]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#506  [17:37:44.528]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#507  [17:37:44.547]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#515  [17:37:44.744]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#516  [17:37:44.744]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#517  [17:37:44.744]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#518  [17:37:44.744]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#527  [17:37:44.958]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#540  [17:37:45.256]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#549  [17:37:45.524]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#558  [17:37:45.774]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#566  [17:37:45.956]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#572  [17:37:46.091]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#573  [17:37:46.097]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, 1, 0.2124999999999999, ["n"] = 3 }
+  --------------------------------------------------------
+
+#575  [17:37:46.111]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#579  [17:37:46.244]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#585  [17:37:46.373]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#589  [17:37:46.460]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#594  [17:37:46.679]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#595  [17:37:46.679]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#597  [17:37:46.740]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#600  [17:37:46.846]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#601  [17:37:46.846]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#605  [17:37:46.888]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#606  [17:37:46.888]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.08, ["n"] = 1 }
+  --------------------------------------------------------
+
+#607  [17:37:46.891]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#608  [17:37:46.907]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#615  [17:37:46.945]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#616  [17:37:46.945]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#617  [17:37:46.945]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#618  [17:37:46.945]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#620  [17:37:47.057]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#624  [17:37:47.295]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#644  [17:37:48.082]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#645  [17:37:48.083]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#654  [17:37:48.493]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#656  [17:37:48.544]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, 1, 0.2124999999999999, ["n"] = 3 }
+  --------------------------------------------------------
+
+#657  [17:37:48.564]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#658  [17:37:48.606]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#659  [17:37:48.606]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#666  [17:37:49.112]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#667  [17:37:49.112]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#668  [17:37:49.112]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#669  [17:37:49.345]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#670  [17:37:49.345]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#672  [17:37:49.428]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#673  [17:37:49.428]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#674  [17:37:49.428]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#675  [17:37:49.428]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#680  [17:37:49.926]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, 1, 0.2124999999999999, ["n"] = 3 }
+  --------------------------------------------------------
+
+#681  [17:37:49.947]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#689  [17:37:50.493]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#690  [17:37:50.493]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#699  [17:37:51.041]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#700  [17:37:51.041]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#712  [17:37:51.794]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#716  [17:37:51.909]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#717  [17:37:51.910]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#725  [17:37:52.292]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#726  [17:37:52.292]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#730  [17:37:52.410]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#737  [17:37:52.811]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#738  [17:37:52.811]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#748  [17:37:53.310]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#749  [17:37:53.310]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#759  [17:37:54.009]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#760  [17:37:54.009]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#770  [17:37:54.634]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#771  [17:37:54.634]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#779  [17:37:55.210]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#780  [17:37:55.210]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#783  [17:37:55.360]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#784  [17:37:55.360]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#796  [17:37:55.926]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#805  [17:37:56.545]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#811  [17:37:57.480]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#812  [17:37:57.492]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#813  [17:37:57.492]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#814  [17:37:57.492]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#815  [17:37:57.606]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#820  [17:37:57.942]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#823  [17:37:58.061]  ANIMATION  Stop                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#827  [17:37:58.205]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#835  [17:37:58.357]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#838  [17:37:58.472]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#841  [17:37:58.594]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#842  [17:37:58.594]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#849  [17:37:58.809]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#850  [17:37:58.809]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#851  [17:37:58.822]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#854  [17:37:58.942]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#855  [17:37:58.942]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#863  [17:37:59.041]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#864  [17:37:59.041]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#865  [17:37:59.073]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#868  [17:37:59.174]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#869  [17:37:59.174]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#875  [17:37:59.323]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#876  [17:37:59.323]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#881  [17:37:59.423]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#884  [17:37:59.506]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#885  [17:37:59.507]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#891  [17:37:59.656]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#892  [17:37:59.657]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#893  [17:37:59.657]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#901  [17:37:59.873]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#908  [17:38:00.040]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#916  [17:38:00.173]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#920  [17:38:00.273]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#935  [17:38:00.657]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#949  [17:38:01.241]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#958  [17:38:01.557]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#963  [17:38:01.739]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#964  [17:38:01.777]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#968  [17:38:01.912]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#969  [17:38:01.912]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#973  [17:38:02.112]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#974  [17:38:02.156]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#978  [17:38:02.211]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#979  [17:38:02.212]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.08, ["n"] = 1 }
+  --------------------------------------------------------
+
+#981  [17:38:02.273]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#987  [17:38:02.291]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#988  [17:38:02.291]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#991  [17:38:02.407]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1001  [17:38:02.690]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1002  [17:38:02.725]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1013  [17:38:03.228]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1014  [17:38:03.228]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1023  [17:38:03.658]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1030  [17:38:03.909]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1040  [17:38:04.527]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1044  [17:38:04.726]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1045  [17:38:04.726]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1047  [17:38:04.811]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1048  [17:38:04.811]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1053  [17:38:05.495]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1054  [17:38:05.495]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1055  [17:38:05.827]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1056  [17:38:05.827]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1061  [17:38:06.958]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1064  [17:38:07.575]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1065  [17:38:08.141]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1066  [17:38:08.141]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1074  [17:38:08.851]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1076  [17:38:09.226]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1077  [17:38:09.226]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1078  [17:38:09.475]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1081  [17:38:09.660]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1082  [17:38:09.660]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1083  [17:38:09.826]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1084  [17:38:09.826]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1087  [17:38:10.143]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1098  [17:38:10.760]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1117  [17:38:11.961]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1118  [17:38:11.961]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1124  [17:38:12.244]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1125  [17:38:12.244]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1131  [17:38:12.803]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1137  [17:38:13.426]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1139  [17:38:13.445]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1149  [17:38:13.993]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1151  [17:38:14.015]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1152  [17:38:14.015]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1153  [17:38:14.015]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1154  [17:38:14.060]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1156  [17:38:14.084]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1157  [17:38:14.108]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1158  [17:38:14.108]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1159  [17:38:14.109]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1168  [17:38:14.456]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1183  [17:38:14.710]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1186  [17:38:14.807]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1194  [17:38:15.005]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1202  [17:38:15.206]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1209  [17:38:15.338]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1231  [17:38:16.022]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1234  [17:38:16.106]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1245  [17:38:16.364]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1251  [17:38:16.505]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1257  [17:38:16.643]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1258  [17:38:16.643]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1261  [17:38:16.705]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1266  [17:38:16.838]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1271  [17:38:16.944]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1275  [17:38:17.072]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1280  [17:38:17.172]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1288  [17:38:17.443]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1292  [17:38:17.561]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1297  [17:38:17.727]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1298  [17:38:17.727]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1303  [17:38:17.865]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1304  [17:38:17.865]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.08, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1305  [17:38:17.889]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1312  [17:38:17.955]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1315  [17:38:18.055]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1324  [17:38:18.307]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1338  [17:38:19.040]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1339  [17:38:19.041]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1348  [17:38:19.458]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1352  [17:38:19.572]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1353  [17:38:19.572]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1369  [17:38:21.262]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1372  [17:38:21.877]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1380  [17:38:23.228]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1381  [17:38:23.228]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1383  [17:38:23.363]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1384  [17:38:23.363]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1386  [17:38:23.419]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1387  [17:38:23.419]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1388  [17:38:23.478]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1389  [17:38:23.478]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1390  [17:38:23.543]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1391  [17:38:23.543]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1392  [17:38:23.610]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1393  [17:38:23.610]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1394  [17:38:23.677]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1395  [17:38:23.677]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1397  [17:38:23.743]  ANIMATION  LoadAnimation     
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { <Animation "Animation">, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1398  [17:38:23.744]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Core
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1399  [17:38:23.760]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1400  [17:38:23.760]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1404  [17:38:24.361]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1405  [17:38:24.361]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1408  [17:38:24.812]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1409  [17:38:24.812]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1412  [17:38:25.494]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1413  [17:38:25.510]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1414  [17:38:25.510]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1415  [17:38:25.510]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1416  [17:38:25.621]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1417  [17:38:25.621]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1418  [17:38:25.621]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1423  [17:38:25.959]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1427  [17:38:26.177]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1431  [17:38:26.306]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1434  [17:38:26.454]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1444  [17:38:26.754]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1446  [17:38:26.787]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1447  [17:38:26.793]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1449  [17:38:26.839]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1452  [17:38:26.905]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1455  [17:38:26.977]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1456  [17:38:26.978]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1458  [17:38:27.088]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1464  [17:38:27.372]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1467  [17:38:27.411]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1468  [17:38:27.411]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1475  [17:38:27.612]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1496  [17:38:28.228]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1497  [17:38:28.244]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
+
+#1500  [17:38:28.321]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1506  [17:38:28.455]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1512  [17:38:28.639]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1519  [17:38:28.805]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1522  [17:38:28.861]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1532  [17:38:29.143]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1534  [17:38:29.204]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1539  [17:38:29.355]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1546  [17:38:29.586]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1547  [17:38:29.586]  ANIMATION  Play                (0.1 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.08, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1554  [17:38:29.672]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1558  [17:38:29.827]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1559  [17:38:29.827]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1568  [17:38:30.043]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1579  [17:38:30.295]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1580  [17:38:30.295]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.2, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1586  [17:38:30.423]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1593  [17:38:30.522]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1594  [17:38:30.523]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1605  [17:38:30.739]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1636  [17:38:31.090]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1642  [17:38:31.188]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1643  [17:38:31.188]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1652  [17:38:31.388]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1705  [17:38:32.821]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1706  [17:38:32.821]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1712  [17:38:33.007]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.25, ["n"] = 1 }
+  --------------------------------------------------------
+
+#1713  [17:38:33.088]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1714  [17:38:33.088]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1715  [17:38:33.089]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1716  [17:38:33.089]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1717  [17:38:33.089]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1718  [17:38:33.089]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1719  [17:38:33.089]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1720  [17:38:33.090]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1721  [17:38:33.090]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1723  [17:38:33.104]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1724  [17:38:33.104]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1725  [17:38:33.104]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1726  [17:38:33.105]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1730  [17:38:33.222]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1736  [17:38:33.437]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1737  [17:38:33.437]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1738  [17:38:33.437]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1740  [17:38:33.471]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1748  [17:38:33.587]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1749  [17:38:33.622]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1754  [17:38:33.788]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1755  [17:38:33.788]  ANIMATION  Stop                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Workspace").Live.Justice_Coder.CharacterHandler.Client
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : {}
+  --------------------------------------------------------
+
+#1815  [17:38:36.826]  ANIMATION  Play                (0.0 ms)
+  Function Address : 0x0681fd6071872a07
+  Name             : pcall
+  Script Path      : game:GetService("Players").Justice_Coder.PlayerScripts.newreplication.Main
+  Source           : [C]
+  Closure Type     : Luau closure  |  Constants : -  |  Upvalues : 0  |  Protos : -
+  Args             : { 0.1, 1, 1.6, ["n"] = 3 }
+  --------------------------------------------------------
